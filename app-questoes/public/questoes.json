@@ -1,0 +1,2004 @@
+{
+  "versao": "1.0.0",
+  "atualizado_em": "2026-11-29",
+  "idioma": "pt-BR",
+  "aviso": "Questões autorais, elaboradas a partir da legislação e de fontes públicas consultadas em novembro de 2026. A reforma tributária ainda está em regulamentação: questões com pode_mudar = true tratam de pontos que podem ser alterados por novas leis, regulamentos ou decisões judiciais. Valores de alíquota como 26,5% são ilustrativos quando o enunciado assim indicar.",
+  "categorias": [
+    {
+      "id": "reforma",
+      "nome": "Reforma Tributária",
+      "descricao": "IBS, CBS, Imposto Seletivo, transição e regimes"
+    },
+    {
+      "id": "irpj_csll",
+      "nome": "IRPJ e CSLL",
+      "descricao": "Tributação do lucro, obrigações acessórias, indébitos e jurisprudência"
+    },
+    {
+      "id": "contabilidade",
+      "nome": "Contabilidade Geral",
+      "descricao": "Fundamentos, demonstrações contábeis e CPCs"
+    }
+  ],
+  "niveis": [
+    {
+      "id": "facil",
+      "nome": "Fácil",
+      "ordem": 1
+    },
+    {
+      "id": "media",
+      "nome": "Média",
+      "ordem": 2
+    },
+    {
+      "id": "dificil",
+      "nome": "Difícil",
+      "ordem": 3
+    },
+    {
+      "id": "muito_dificil",
+      "nome": "Muito difícil",
+      "ordem": 4
+    }
+  ],
+  "questoes": [
+    {
+      "id": "RT-001",
+      "categoria": "reforma",
+      "tema": "Visão geral",
+      "nivel": "facil",
+      "enunciado": "Na reforma tributária do consumo, a CBS (Contribuição sobre Bens e Serviços), de competência da União, substitui quais tributos?",
+      "alternativas": {
+        "A": "ICMS e IPI",
+        "B": "IPI e IOF",
+        "C": "IRPJ e CSLL",
+        "D": "PIS e Cofins",
+        "E": "ICMS e ISS"
+      },
+      "resposta": "D",
+      "explicacao": "A CBS é o tributo federal do novo modelo e entra no lugar do PIS e da Cofins, que deixam de existir em 2027. ICMS e ISS são substituídos pelo IBS (estadual e municipal). IRPJ e CSLL tributam o lucro e não fazem parte da reforma do consumo. O IPI não é “trocado” pela CBS: a partir de 2027 ele tem alíquota zerada para quase todos os produtos (fica apenas para os que têm industrialização incentivada na Zona Franca de Manaus), e o Imposto Seletivo passa a tributar produtos prejudiciais à saúde ou ao meio ambiente.",
+      "base_legal": "EC 132/2023 (CF, art. 195, V; ADCT, art. 126); LC 214/2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-002",
+      "categoria": "reforma",
+      "tema": "Visão geral",
+      "nivel": "facil",
+      "enunciado": "O IBS (Imposto sobre Bens e Serviços) substituirá quais tributos?",
+      "alternativas": {
+        "A": "ICMS (estadual) e ISS (municipal)",
+        "B": "IPI (federal) e ICMS (estadual)",
+        "C": "ISS e IPTU (impostos municipais)",
+        "D": "PIS e Cofins (contribuições federais)",
+        "E": "ICMS e IPVA (impostos estaduais)"
+      },
+      "resposta": "A",
+      "explicacao": "O IBS é um imposto “compartilhado”: pertence aos Estados, ao Distrito Federal e aos Municípios ao mesmo tempo. Ele substitui o ICMS (estadual) e o ISS (municipal), que serão reduzidos aos poucos entre 2029 e 2032 e extintos em 2033. IPVA e IPTU continuam existindo, porque são impostos sobre o patrimônio, e não sobre o consumo.",
+      "base_legal": "EC 132/2023 (CF, art. 156-A; ADCT, arts. 128 e 129); LC 214/2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-003",
+      "categoria": "reforma",
+      "tema": "Visão geral",
+      "nivel": "facil",
+      "enunciado": "O novo modelo de tributação do consumo é chamado de “IVA dual”. O que essa expressão significa?",
+      "alternativas": {
+        "A": "Um único imposto federal cobrado duas vezes na mesma venda, uma pelo vendedor e outra pelo comprador",
+        "B": "O ICMS cobrado ao mesmo tempo no estado de origem e no de destino, com partilha entre eles",
+        "C": "Dois tributos sobre valor agregado com regras harmonizadas: CBS (federal) e IBS (estadual e municipal)",
+        "D": "Um imposto sobre a renda e outro sobre o consumo, ambos com a mesma alíquota nacional",
+        "E": "A unificação do IPI e do ICMS em um só tributo, recolhido em uma única guia mensal"
+      },
+      "resposta": "C",
+      "explicacao": "IVA quer dizer Imposto sobre Valor Agregado: um tributo sobre o consumo em que cada empresa da cadeia desconta o imposto já pago nas etapas anteriores, de modo que, no fim, só o valor acrescentado em cada etapa é tributado. É “dual” porque são dois tributos com o mesmo desenho (fato gerador, base de cálculo e regras de crédito praticamente iguais): a CBS, da União, e o IBS, de Estados, DF e Municípios.",
+      "base_legal": "EC 132/2023; LC 214/2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-004",
+      "categoria": "reforma",
+      "tema": "Legislação",
+      "nivel": "facil",
+      "enunciado": "Qual norma alterou a Constituição Federal para criar o IBS, a CBS e o Imposto Seletivo?",
+      "alternativas": {
+        "A": "Emenda Constitucional nº 132/2023",
+        "B": "Lei nº 9.430/1996",
+        "C": "Lei Complementar nº 123/2006",
+        "D": "Lei Complementar nº 87/1996 (Lei Kandir)",
+        "E": "Lei Complementar nº 116/2003"
+      },
+      "resposta": "A",
+      "explicacao": "A EC 132, promulgada em dezembro de 2023, mudou a Constituição: criou o IBS, a CBS e o Imposto Seletivo e escreveu no ADCT o calendário de transição até 2033. Depois vieram as leis que detalham as regras: a LC 214/2025 (institui e regulamenta IBS, CBS e IS) e a LC 227/2026 (cria o Comitê Gestor do IBS, entre outros pontos). As demais opções tratam de outros assuntos: Lei Kandir (ICMS), LC 116 (ISS), LC 123 (Simples Nacional) e Lei 9.430 (tributos federais como IRPJ e CSLL).",
+      "base_legal": "EC 132/2023; LC 214/2025; LC 227/2026",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-005",
+      "categoria": "reforma",
+      "tema": "Princípios",
+      "nivel": "facil",
+      "enunciado": "No IBS, vale o “princípio do destino”. Na prática, isso significa que o imposto:",
+      "alternativas": {
+        "A": "Fica com o Estado e o Município de quem compra (onde ocorre o consumo)",
+        "B": "É sempre dividido meio a meio entre o estado de origem e o de destino",
+        "C": "Fica com o Estado onde o produto foi fabricado ou de onde a mercadoria saiu",
+        "D": "É arrecadado pela União e repassado aos Estados conforme a população",
+        "E": "Fica com o Município onde a empresa vendedora tem a sua sede"
+      },
+      "resposta": "A",
+      "explicacao": "Hoje, boa parte do ICMS fica com o estado de origem (onde está quem vende), o que alimenta a “guerra fiscal” entre estados para atrair empresas. No IBS, a arrecadação passa a pertencer ao local de destino, ou seja, onde está quem compra ou consome. Essa mudança na divisão do dinheiro entre os entes será gradual, de 2029 a 2078, para não desequilibrar de uma vez as finanças de quem perde arrecadação.",
+      "base_legal": "EC 132/2023 (CF, art. 156-A; ADCT, art. 131); LC 214/2025; LC 227/2026",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-006",
+      "categoria": "reforma",
+      "tema": "Transição",
+      "nivel": "facil",
+      "enunciado": "Em que ano o ICMS e o ISS deixam de existir, encerrando a transição dos tributos para o novo sistema?",
+      "alternativas": {
+        "A": "2026",
+        "B": "2027",
+        "C": "2029",
+        "D": "2032",
+        "E": "2033"
+      },
+      "resposta": "E",
+      "explicacao": "O calendário é: 2026 é o ano de teste (CBS de 0,9% e IBS de 0,1%); em 2027 a CBS passa a ser cobrada para valer e o PIS e a Cofins são extintos; de 2029 a 2032 o ICMS e o ISS vão diminuindo (90%, 80%, 70% e 60% das alíquotas) enquanto o IBS aumenta; e em 2033 o ICMS e o ISS são extintos, com o novo sistema funcionando por completo.",
+      "base_legal": "EC 132/2023 (ADCT, arts. 125 a 129)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "RT-007",
+      "categoria": "reforma",
+      "tema": "Créditos",
+      "nivel": "facil",
+      "enunciado": "A reforma adota a “não cumulatividade plena” para o IBS e a CBS. Isso quer dizer que a empresa do regime regular:",
+      "alternativas": {
+        "A": "Só pode tomar crédito se for tributada pelo lucro real, como ocorre hoje no PIS/Cofins",
+        "B": "Pode se creditar do IBS e da CBS de praticamente todas as aquisições, exceto as de uso ou consumo pessoal",
+        "C": "Só pode tomar crédito sobre a matéria-prima que se incorpora fisicamente ao produto final",
+        "D": "Só pode tomar crédito sobre bens do ativo imobilizado, apropriados em 48 meses",
+        "E": "Só pode tomar crédito dos insumos essenciais e relevantes à atividade, como no PIS/Cofins atual"
+      },
+      "resposta": "B",
+      "explicacao": "No sistema atual, o direito a crédito é cheio de restrições (no PIS/Cofins depende do conceito de “insumo”; no ICMS, muitas vezes só vale o que entra fisicamente no produto). No IBS e na CBS a lógica se inverte: toda aquisição gera crédito, e a lei lista as exceções — principalmente os bens e serviços de uso ou consumo pessoal (como joias, bebidas alcoólicas e itens recreativos). É o chamado crédito financeiro, ou crédito amplo.",
+      "base_legal": "EC 132/2023 (CF, art. 156-A, § 1º, VIII); LC 214/2025, arts. 47 e 57",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-008",
+      "categoria": "reforma",
+      "tema": "Alíquotas",
+      "nivel": "facil",
+      "enunciado": "Os produtos que fazem parte da Cesta Básica Nacional de Alimentos (como arroz, feijão e leite) terão qual tratamento no IBS e na CBS?",
+      "alternativas": {
+        "A": "Redução de 30% das alíquotas",
+        "B": "Alíquota zero",
+        "C": "Redução de 60% das alíquotas",
+        "D": "Alíquota cheia, com devolução integral ao consumidor",
+        "E": "Isenção apenas da CBS, com IBS integral"
+      },
+      "resposta": "B",
+      "explicacao": "A LC 214/2025 criou a Cesta Básica Nacional de Alimentos (lista do Anexo I), com alíquota zero de IBS e CBS. Outros alimentos, que não estão na cesta, podem ter redução de 60% se estiverem na lista do Anexo VII. O cashback é outra coisa: é a devolução de parte do imposto pago por famílias de baixa renda.",
+      "base_legal": "LC 214/2025 (Cesta Básica Nacional de Alimentos – Anexo I)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-009",
+      "categoria": "reforma",
+      "tema": "Cashback",
+      "nivel": "facil",
+      "enunciado": "Quem tem direito ao cashback (devolução personalizada) do IBS e da CBS?",
+      "alternativas": {
+        "A": "Famílias do CadÚnico com renda familiar mensal por pessoa de até meio salário mínimo",
+        "B": "Microempreendedores individuais (MEI) que emitirem nota fiscal em todas as vendas",
+        "C": "Todos os consumidores pessoas físicas, proporcionalmente ao que gastarem no mês",
+        "D": "Aposentados e pensionistas do INSS com renda de até dois salários mínimos",
+        "E": "Empresas optantes pelo Simples Nacional com receita anual de até R$ 360 mil"
+      },
+      "resposta": "A",
+      "explicacao": "O cashback devolve parte do imposto pago pelas famílias mais pobres. Os requisitos são: estar inscrito no Cadastro Único (CadÚnico), ter renda familiar mensal por pessoa de até meio salário mínimo, morar no Brasil e ter CPF regular. Empresas não recebem cashback — elas já recuperam o imposto por meio dos créditos.",
+      "base_legal": "EC 132/2023 (CF, art. 156-A, § 5º, VIII, e § 13); LC 214/2025, arts. 112 a 124 (requisitos no art. 113)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-010",
+      "categoria": "reforma",
+      "tema": "Transição",
+      "nivel": "facil",
+      "enunciado": "Em 2026, o “ano de teste” da reforma, quais alíquotas devem ser destacadas nas notas fiscais?",
+      "alternativas": {
+        "A": "CBS de 0,5% e IBS de 0,5%",
+        "B": "CBS de 0,9% e IBS de 0,1%",
+        "C": "CBS de 9% e IBS de 1%",
+        "D": "CBS de 26,5% e IBS de 0%",
+        "E": "CBS de 0,1% e IBS de 0,9%"
+      },
+      "resposta": "B",
+      "explicacao": "Em 2026 as alíquotas são simbólicas (0,9% de CBS e 0,1% de IBS), porque o objetivo é testar sistemas e notas fiscais. A empresa que cumpre as obrigações acessórias (preenche corretamente os novos campos) fica dispensada de recolher esses valores; e, se recolher, pode compensá-los com o PIS e a Cofins devidos. Ou seja: em regra, não há aumento de carga em 2026.",
+      "base_legal": "EC 132/2023 (ADCT, art. 125); LC 214/2025, art. 348",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-011",
+      "categoria": "reforma",
+      "tema": "Split payment",
+      "nivel": "facil",
+      "enunciado": "O que é o split payment previsto na reforma tributária?",
+      "alternativas": {
+        "A": "Um desconto automático no IBS e na CBS para quem paga à vista, aplicado pelo banco no Pix",
+        "B": "O parcelamento automático do IBS e da CBS devidos pela empresa em até 12 vezes, sem juros, no cartão de crédito corporativo",
+        "C": "A cobrança do imposto do consumidor final na declaração anual de IR, separada do preço do produto",
+        "D": "A separação automática do IBS e da CBS no momento do pagamento, com envio direto ao Fisco e o valor líquido ao fornecedor",
+        "E": "A divisão da arrecadação entre União, Estados e Municípios, feita pelo Comitê Gestor do IBS no fim de cada ano-calendário"
+      },
+      "resposta": "D",
+      "explicacao": "“Split” significa dividir. Quando o cliente paga (Pix, boleto, cartão etc.), o sistema de pagamento separa o valor do tributo e o envia direto ao governo; o vendedor recebe só a parte dele. Isso reduz a sonegação e a inadimplência e dá ao comprador a segurança de que o tributo foi pago — o que importa porque, em regra, o crédito depende desse pagamento. A implantação é gradual: segundo a Receita Federal, começa de forma facultativa no 2º semestre de 2027 (só entre empresas), com obrigatoriedade prevista para 2028.",
+      "base_legal": "LC 214/2025, arts. 31 a 35",
+      "pode_mudar": true,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-012",
+      "categoria": "reforma",
+      "tema": "Base de cálculo",
+      "nivel": "facil",
+      "enunciado": "Uma empresa vende uma mercadoria por R$ 1.000,00 (valor da operação, sem os tributos). Considere, apenas para o exemplo, uma alíquota somada de IBS + CBS de 25%, calculada “por fora”. Quanto o cliente pagará no total?",
+      "alternativas": {
+        "A": "R$ 750,00",
+        "B": "R$ 1.000,00",
+        "C": "R$ 1.200,00",
+        "D": "R$ 1.250,00",
+        "E": "R$ 1.333,33"
+      },
+      "resposta": "D",
+      "explicacao": "“Por fora” significa que o tributo não entra na sua própria base: calcula-se 25% sobre R$ 1.000,00 = R$ 250,00, que são somados ao preço, totalizando R$ 1.250,00. O valor de R$ 1.333,33 seria o resultado de um cálculo “por dentro” (como no ICMS atual), em que o imposto faz parte da própria base: R$ 1.000 ÷ (1 − 0,25). A cobrança por fora deixa claro, na nota, quanto do preço é tributo.",
+      "base_legal": "LC 214/2025, art. 12, § 2º, I",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "RT-013",
+      "categoria": "reforma",
+      "tema": "Exportação e importação",
+      "nivel": "facil",
+      "enunciado": "Na exportação de bens e serviços, o IBS e a CBS:",
+      "alternativas": {
+        "A": "Incidem normalmente, como em qualquer venda, e o exportador pode repassá-los ao cliente",
+        "B": "Não incidem, e o exportador mantém o direito de usar os créditos das suas aquisições",
+        "C": "Não incidem, mas o exportador precisa estornar os créditos das suas aquisições",
+        "D": "Incidem com redução de 60% das alíquotas, para estimular a competitividade",
+        "E": "Incidem apenas na parcela da CBS, pois o IBS não alcança operações com o exterior"
+      },
+      "resposta": "B",
+      "explicacao": "A ideia é não “exportar tributo”: o produto brasileiro chega ao exterior sem IBS e CBS embutidos, o que o torna mais competitivo. E, para que o tributo das compras não vire custo, o exportador mantém o direito aos créditos do que adquiriu, podendo usá-los para pagar outros débitos ou pedir ressarcimento.",
+      "base_legal": "EC 132/2023 (CF, art. 156-A, § 1º, III); LC 214/2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-014",
+      "categoria": "reforma",
+      "tema": "Incidência",
+      "nivel": "facil",
+      "enunciado": "Sobre qual das situações abaixo o IBS e a CBS NÃO incidem?",
+      "alternativas": {
+        "A": "Locação de máquinas e equipamentos para uma obra de construção civil",
+        "B": "Serviço de consultoria tributária prestado por uma empresa a outra empresa",
+        "C": "Cessão onerosa do direito de uso de uma marca a uma franqueada",
+        "D": "Licenciamento de software de gestão contratado por uma indústria",
+        "E": "Salário pago a empregado com carteira assinada pelo trabalho prestado à empresa"
+      },
+      "resposta": "E",
+      "explicacao": "O IBS e a CBS têm base ampla: incidem sobre operações onerosas com bens (inclusive imateriais e direitos) e com serviços — por isso consultoria, software, locação e cessão de direitos são tributados. Mas a lei exclui expressamente o serviço prestado por pessoa física em razão de relação de emprego: o salário não é uma “venda de serviço” para esses tributos.",
+      "base_legal": "LC 214/2025, arts. 4º e 6º, I",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-015",
+      "categoria": "reforma",
+      "tema": "Transição",
+      "nivel": "media",
+      "enunciado": "Quais mudanças estão previstas para 2027?",
+      "alternativas": {
+        "A": "CBS cobrada para valer, fim do PIS e da Cofins, IPI zerado para a maioria dos produtos e início do Imposto Seletivo",
+        "B": "Extinção do ICMS e do ISS e início da cobrança do IBS com alíquota cheia em todo o país",
+        "C": "Cobrança do IBS com alíquota cheia, extinção da CBS e manutenção do PIS e da Cofins cumulativos até o fim de 2033",
+        "D": "Início da redução de 10% das alíquotas do ICMS e do ISS, cobrança plena do IBS e extinção do IPI para todos os produtos",
+        "E": "Fim da fase de teste da CBS, que passa a 0,9%, e extinção imediata do Simples Nacional"
+      },
+      "resposta": "A",
+      "explicacao": "2027 é o ano da “virada federal”: a CBS passa a ser cobrada com sua alíquota de referência (reduzida em 0,1 ponto percentual em 2027 e 2028), o PIS e a Cofins são extintos, o IPI fica com alíquota zero (exceto para produtos com industrialização incentivada na Zona Franca de Manaus) e começa o Imposto Seletivo. Já o IBS continua simbólico em 2027 e 2028 (0,1%), e a troca de ICMS/ISS por IBS só começa em 2029. Atenção: tramita a PEC 22/2026, que propõe manter o IPI dos produtos sujeitos ao Imposto Seletivo até o IS começar a ser cobrado.",
+      "base_legal": "EC 132/2023 (ADCT, arts. 126 e 127); LC 214/2025",
+      "pode_mudar": true,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-016",
+      "categoria": "reforma",
+      "tema": "Transição",
+      "nivel": "media",
+      "enunciado": "Uma mercadoria tem hoje alíquota de ICMS de 18%. Se a lei estadual não mudar, qual será a alíquota aplicável desse ICMS em 2031, pela regra de transição da EC 132/2023?",
+      "alternativas": {
+        "A": "10,8%",
+        "B": "12,6%",
+        "C": "14,4%",
+        "D": "16,2%",
+        "E": "18,0%"
+      },
+      "resposta": "B",
+      "explicacao": "De 2029 a 2032, as alíquotas do ICMS e do ISS passam a ser uma fração da alíquota da legislação: 9/10 em 2029, 8/10 em 2030, 7/10 em 2031 e 6/10 em 2032. Em 2031: 18% × 7/10 = 12,6%. Os demais valores correspondem a 2029 (16,2%), 2030 (14,4%), 2032 (10,8%) e à alíquota sem redução (18%). Em 2033, o ICMS é extinto.",
+      "base_legal": "EC 132/2023 (ADCT, art. 128)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "RT-017",
+      "categoria": "reforma",
+      "tema": "Imposto Seletivo",
+      "nivel": "media",
+      "enunciado": "O Imposto Seletivo (IS) incide sobre bens e serviços prejudiciais à saúde ou ao meio ambiente. Sobre qual das operações abaixo ele NÃO pode incidir?",
+      "alternativas": {
+        "A": "Venda de cigarros",
+        "B": "Concursos de prognósticos (apostas)",
+        "C": "Venda de bebidas açucaradas",
+        "D": "Venda de embarcações e aeronaves",
+        "E": "Fornecimento de energia elétrica"
+      },
+      "resposta": "E",
+      "explicacao": "A própria Constituição proíbe o IS sobre as exportações (com exceção da extração mineral) e sobre operações com energia elétrica e com telecomunicações. A LC 214/2025 lista onde ele incide: veículos, embarcações e aeronaves, produtos fumígenos (como cigarros), bebidas alcoólicas, bebidas açucaradas, bens minerais e concursos de prognósticos e fantasy sport.",
+      "base_legal": "EC 132/2023 (CF, art. 153, VIII, e § 6º, I); LC 214/2025, art. 409",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-018",
+      "categoria": "reforma",
+      "tema": "Regimes diferenciados",
+      "nivel": "media",
+      "enunciado": "Um escritório de contabilidade (sociedade formada por contadores registrados no CRC e que atende aos requisitos da lei) presta serviços contábeis. Qual tratamento esses serviços recebem no IBS e na CBS?",
+      "alternativas": {
+        "A": "Redução de 60% das alíquotas",
+        "B": "Alíquota zero",
+        "C": "Isenção da CBS, com IBS pela alíquota cheia",
+        "D": "Alíquota cheia, sem nenhuma redução",
+        "E": "Redução de 30% das alíquotas"
+      },
+      "resposta": "E",
+      "explicacao": "A LC 214/2025 reduz em 30% as alíquotas sobre os serviços de 18 profissões intelectuais regulamentadas e fiscalizadas por conselho profissional — entre elas contabilistas, advogados, administradores, economistas, engenheiros e arquitetos. Para as sociedades, há requisitos (por exemplo, sócios habilitados na profissão e fiscalizados pelo conselho e vedação de pessoa jurídica como sócia). Médicos e dentistas não estão nessa lista de 18: os serviços de saúde listados na lei têm redução de 60%.",
+      "base_legal": "LC 214/2025, art. 127",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-019",
+      "categoria": "reforma",
+      "tema": "Regimes diferenciados",
+      "nivel": "media",
+      "enunciado": "Qual dos itens abaixo está entre os que têm redução de 60% das alíquotas do IBS e da CBS?",
+      "alternativas": {
+        "A": "Venda de automóveis de passeio novos por concessionárias",
+        "B": "Serviços de advocacia prestados por sociedade de advogados",
+        "C": "Venda de bebidas alcoólicas por distribuidoras atacadistas",
+        "D": "Serviços de educação listados na lei (Anexo II da LC 214/2025)",
+        "E": "Serviços de desenvolvimento e licenciamento de software"
+      },
+      "resposta": "D",
+      "explicacao": "A redução de 60% beneficia grupos considerados essenciais, como serviços de educação e de saúde (listados em anexos da lei), dispositivos médicos, medicamentos, alimentos do Anexo VII, produtos de higiene pessoal e limpeza consumidos principalmente por famílias de baixa renda, produtos e insumos agropecuários e produções artísticas e culturais, entre outros. A advocacia tem redução de 30% (profissão intelectual); automóveis e software seguem a alíquota padrão; e bebidas alcoólicas, além da alíquota padrão, sofrem o Imposto Seletivo.",
+      "base_legal": "LC 214/2025, art. 128",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-020",
+      "categoria": "reforma",
+      "tema": "Simples Nacional",
+      "nivel": "media",
+      "enunciado": "Uma empresa do regime regular compra mercadorias de um fornecedor optante pelo Simples Nacional que NÃO optou por recolher o IBS e a CBS pelo regime regular. Quanto ao crédito, a compradora:",
+      "alternativas": {
+        "A": "Pode tomar crédito apenas no valor de IBS e CBS que o fornecedor efetivamente pagou no Simples Nacional",
+        "B": "Não pode tomar nenhum crédito, porque o fornecedor do Simples não destaca IBS e CBS na nota fiscal",
+        "C": "Pode tomar crédito presumido de 50% da alíquota de referência, independentemente do valor pago",
+        "D": "Só pode tomar crédito se o fornecedor for MEI, cujo valor fixo mensal já inclui o IBS e a CBS",
+        "E": "Pode tomar crédito pela alíquota de referência cheia, como se o fornecedor fosse do regime regular"
+      },
+      "resposta": "A",
+      "explicacao": "Quem está no Simples recolhe IBS e CBS dentro do DAS, com percentuais bem menores que os do regime regular. Por isso, o cliente só pode se creditar do valor que o fornecedor de fato recolheu no Simples — normalmente um crédito pequeno. É esse ponto que faz muitas empresas do Simples avaliarem o “Simples híbrido” (recolher IBS e CBS por fora do DAS), para que seus clientes possam tomar crédito integral.",
+      "base_legal": "LC 214/2025, art. 47; LC 123/2006 (alterada pelas LC 214/2025 e 227/2026)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-021",
+      "categoria": "reforma",
+      "tema": "Simples Nacional",
+      "nivel": "media",
+      "enunciado": "A empresa optante pelo Simples Nacional pode escolher recolher o IBS e a CBS pelo regime regular, fora do DAS (o chamado “Simples híbrido”). Com que periodicidade essa opção é exercida?",
+      "alternativas": {
+        "A": "Semestral",
+        "B": "Mensal",
+        "C": "Uma única vez, de forma irretratável para sempre",
+        "D": "A cada três anos",
+        "E": "Anual, sempre em janeiro"
+      },
+      "resposta": "A",
+      "explicacao": "A opção pelo regime regular do IBS e da CBS dentro do Simples vale por semestre. Pelo manual do Comitê Gestor do Simples Nacional (2026), a janela de setembro vale para o semestre de janeiro a junho seguinte e a de março, para julho a dezembro — a primeira foi em setembro de 2026, com efeitos a partir de janeiro de 2027. Quem opta passa a recolher IBS e CBS pelas alíquotas normais, mas pode tomar créditos nas compras e permite que seus clientes tomem crédito integral. O MEI não pode fazer essa opção.",
+      "base_legal": "LC 123/2006, art. 13 (redação das LC 214/2025 e 227/2026); Resolução CGSN nº 186/2026",
+      "pode_mudar": true,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-022",
+      "categoria": "reforma",
+      "tema": "Comitê Gestor do IBS",
+      "nivel": "media",
+      "enunciado": "Qual órgão é responsável por administrar o IBS de forma integrada, em nome dos Estados, do DF e dos Municípios (arrecadar, distribuir a arrecadação, uniformizar a interpretação e editar o regulamento)?",
+      "alternativas": {
+        "A": "Conselho Nacional de Política Fazendária (Confaz)",
+        "B": "Senado Federal",
+        "C": "Comitê Gestor do IBS (CG-IBS)",
+        "D": "Receita Federal do Brasil",
+        "E": "Tribunal de Contas da União (TCU)"
+      },
+      "resposta": "C",
+      "explicacao": "O Comitê Gestor do IBS foi instituído de forma definitiva pela LC 227/2026 (que veio do PLP 108/2024). Ele concentra a administração do imposto que pertence, ao mesmo tempo, a Estados, DF e Municípios. A CBS, por ser federal, é administrada pela Receita Federal. O Confaz é o órgão de coordenação do ICMS atual; o Senado fixa as alíquotas de referência; e o TCU participa do cálculo dessas alíquotas.",
+      "base_legal": "EC 132/2023 (CF, art. 156-B); LC 227/2026",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-023",
+      "categoria": "reforma",
+      "tema": "Alíquotas",
+      "nivel": "media",
+      "enunciado": "Quem fixa a alíquota de referência da CBS?",
+      "alternativas": {
+        "A": "O Senado Federal, por resolução, com base em cálculo do Poder Executivo homologado pelo TCU",
+        "B": "O Congresso Nacional, por lei ordinária aprovada a cada ano junto com o orçamento",
+        "C": "O Presidente da República, por decreto, com base em estudo do Ministério da Fazenda",
+        "D": "O Comitê Gestor do IBS, por resolução do seu Conselho Superior, ouvida a Receita Federal",
+        "E": "A Receita Federal, por instrução normativa, após consulta pública aos contribuintes"
+      },
+      "resposta": "A",
+      "explicacao": "O rito é: a Receita Federal propõe a metodologia e o cálculo, o TCU homologa e calcula, e o Senado fixa a alíquota de referência por resolução. Para 2027, o TCU aprovou em 28/10/2026 o cálculo de 11,3%, e o Senado tinha até 15/12/2026 para fixá-la — sem a resolução no prazo, vale o percentual calculado pelo TCU. As alíquotas de referência do IBS (estadual e municipal) também são fixadas pelo Senado, e cada ente pode definir a sua própria alíquota por lei.",
+      "base_legal": "EC 132/2023 (ADCT, art. 130); LC 214/2025, arts. 18 a 20 e regras de transição",
+      "pode_mudar": true,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-024",
+      "categoria": "reforma",
+      "tema": "Créditos",
+      "nivel": "media",
+      "enunciado": "Uma empresa do regime regular faz as aquisições abaixo. Em qual delas a LC 214/2025 PROÍBE o crédito de IBS e CBS por considerá-la de uso ou consumo pessoal?",
+      "alternativas": {
+        "A": "Equipamentos de proteção individual (EPI) fornecidos aos empregados",
+        "B": "Energia elétrica consumida na fábrica",
+        "C": "Matéria-prima utilizada na produção",
+        "D": "Uniformes dos empregados",
+        "E": "Joias compradas pela empresa e dadas de presente a um diretor"
+      },
+      "resposta": "E",
+      "explicacao": "O crédito é a regra, e o uso ou consumo pessoal é a principal exceção. A lei considera de uso pessoal, por exemplo, joias, pedras e metais preciosos, obras de arte, bebidas alcoólicas, derivados do tabaco, armas e munições e bens e serviços recreativos, esportivos e estéticos — além de bens e serviços fornecidos de graça a sócios, administradores e empregados. Há exceções expressas para itens ligados ao trabalho, como uniformes e EPIs. Se a empresa tomar crédito de algo de uso pessoal, terá de estorná-lo com acréscimos.",
+      "base_legal": "LC 214/2025, arts. 47 e 57",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-025",
+      "categoria": "reforma",
+      "tema": "Contribuintes",
+      "nivel": "media",
+      "enunciado": "Quem é o “nanoempreendedor” na LC 214/2025?",
+      "alternativas": {
+        "A": "O MEI com receita anual de até R$ 81 mil, que recolhe IBS e CBS em valor fixo mensal",
+        "B": "A empresa do Simples Nacional com no máximo um empregado registrado",
+        "C": "A pessoa física, não inscrita como MEI, com receita anual abaixo de 50% do limite do MEI",
+        "D": "A microempresa do Simples Nacional com receita anual de até R$ 360 mil",
+        "E": "Qualquer pessoa física que preste serviços por aplicativo, sem limite de receita"
+      },
+      "resposta": "C",
+      "explicacao": "O nanoempreendedor é o pequeno trabalhador por conta própria (por exemplo, quem faz “bicos” ou trabalha por aplicativo com receita baixa). Ele não é contribuinte do IBS e da CBS. A lei não fixa um valor em reais: usa 50% do limite do MEI (com o limite atual de R$ 81.000, o teto fica abaixo de R$ 40.500). Se o limite do MEI mudar, o do nanoempreendedor muda junto.",
+      "base_legal": "LC 214/2025, art. 26, IV",
+      "pode_mudar": true,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-026",
+      "categoria": "reforma",
+      "tema": "Contribuintes",
+      "nivel": "media",
+      "enunciado": "O produtor rural (pessoa física ou jurídica) não é contribuinte do IBS e da CBS quando a sua receita no ano-calendário for inferior a:",
+      "alternativas": {
+        "A": "R$ 81 mil",
+        "B": "R$ 360 mil",
+        "C": "R$ 3,6 milhões",
+        "D": "R$ 4,8 milhões",
+        "E": "R$ 78 milhões"
+      },
+      "resposta": "C",
+      "explicacao": "O produtor rural com receita anual abaixo de R$ 3,6 milhões (valor atualizado pelo IPCA) e o produtor rural integrado não são contribuintes, mas podem optar, a qualquer tempo, por entrar no regime regular. Quem compra deles, sendo contribuinte do regime regular, pode apropriar crédito presumido sobre a aquisição. Os outros valores são limites de outros regimes (MEI, microempresa, Simples Nacional e lucro presumido).",
+      "base_legal": "LC 214/2025, arts. 164 a 168",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "RT-027",
+      "categoria": "reforma",
+      "tema": "Planejamento tributário",
+      "nivel": "media",
+      "enunciado": "Hoje, uma empresa do lucro presumido paga PIS e Cofins no regime cumulativo (3,65%, sem créditos). Com a CBS, a partir de 2027, essa empresa (fora do Simples) passará a:",
+      "alternativas": {
+        "A": "Apurar a CBS com débitos e créditos (não cumulativa), como uma empresa do lucro real",
+        "B": "Continuar no regime cumulativo, com alíquota de 3,65% e sem direito a créditos",
+        "C": "Pagar a CBS calculada sobre o lucro presumido, e não sobre as vendas",
+        "D": "Ficar isenta da CBS até 2033, por ser optante pelo lucro presumido",
+        "E": "Pagar a CBS por uma alíquota reduzida fixa, sem direito a nenhum crédito"
+      },
+      "resposta": "A",
+      "explicacao": "No sistema atual, o regime do Imposto de Renda “arrasta” o do PIS/Cofins: lucro presumido costuma ficar no cumulativo (0,65% + 3% = 3,65%) e lucro real no não cumulativo (1,65% + 7,6% = 9,25%). Na CBS isso acaba: toda empresa do regime regular apura débitos e créditos, qualquer que seja o seu regime de IR. Consequência prática: o comparativo “lucro real × lucro presumido” passa a envolver basicamente IRPJ e CSLL, e a margem e o volume de créditos de cada empresa ganham peso no planejamento.",
+      "base_legal": "LC 214/2025, arts. 47 e seguintes",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-028",
+      "categoria": "reforma",
+      "tema": "Créditos",
+      "nivel": "media",
+      "enunciado": "Uma empresa do regime regular comprou insumos por R$ 40.000 + IBS/CBS e vendeu seus produtos por R$ 100.000 + IBS/CBS no mesmo mês. Considere, só para o exemplo, alíquota somada de 26,5% nas duas operações e que o fornecedor recolheu o tributo. Quanto a empresa terá de recolher de IBS + CBS no mês?",
+      "alternativas": {
+        "A": "R$ 10.600",
+        "B": "R$ 15.900",
+        "C": "R$ 26.500",
+        "D": "R$ 37.100",
+        "E": "R$ 60.000"
+      },
+      "resposta": "B",
+      "explicacao": "Débito na venda: R$ 100.000 × 26,5% = R$ 26.500. Crédito na compra: R$ 40.000 × 26,5% = R$ 10.600. Valor a recolher: R$ 26.500 − R$ 10.600 = R$ 15.900. Repare que R$ 15.900 é exatamente 26,5% do valor que a empresa agregou (R$ 100.000 − R$ 40.000 = R$ 60.000): é por isso que se fala em imposto sobre o valor agregado.",
+      "base_legal": "LC 214/2025, arts. 12 e 47",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "RT-029",
+      "categoria": "reforma",
+      "tema": "Split payment",
+      "nivel": "media",
+      "enunciado": "Para o comprador do regime regular, qual é a principal vantagem de pagar o fornecedor por meio do split payment?",
+      "alternativas": {
+        "A": "Ficar dispensado de emitir e guardar os documentos fiscais das compras pagas pelo split",
+        "B": "Garantir que o tributo foi recolhido no próprio pagamento, assegurando o direito ao crédito",
+        "C": "Poder tomar crédito em dobro sobre as compras pagas pelo sistema bancário",
+        "D": "Pagar alíquota reduzida de IBS e CBS nas compras liquidadas pelo split payment",
+        "E": "Adiar o pagamento do IBS e da CBS da compra para o mês seguinte, sem juros"
+      },
+      "resposta": "B",
+      "explicacao": "Como, em regra, o crédito do comprador depende de o tributo do fornecedor ter sido extinto (pago), o split payment elimina esse risco: o valor do tributo é separado e recolhido no momento do pagamento, e o comprador não fica dependendo de o fornecedor pagar a guia depois. Por isso, mesmo enquanto o split for facultativo, ele tende a interessar a quem compra.",
+      "base_legal": "LC 214/2025, arts. 31 a 35 e 47",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-030",
+      "categoria": "reforma",
+      "tema": "Imposto Seletivo",
+      "nivel": "dificil",
+      "enunciado": "Assinale a afirmativa correta sobre o Imposto Seletivo (IS):",
+      "alternativas": {
+        "A": "É de competência dos Estados, arrecadado pelo Comitê Gestor e dividido com os Municípios",
+        "B": "Incide em todas as etapas da cadeia, com direito a crédito para o comprador, como o IBS",
+        "C": "Incide também sobre as exportações de bebidas e cigarros, para desestimular o consumo",
+        "D": "Incide uma única vez, não integra a própria base de cálculo e integra a base do IBS e da CBS",
+        "E": "Tem alíquotas fixadas por resolução do Senado Federal, revistas a cada cinco anos"
+      },
+      "resposta": "D",
+      "explicacao": "O IS é federal, extrafiscal (serve para desestimular o consumo) e monofásico: incide uma só vez. Ele não entra na sua própria base, mas entra na base do IBS e da CBS (e, na transição, também na do ICMS e do ISS). Não incide sobre exportações (salvo na extração mineral) nem sobre energia elétrica e telecomunicações. Suas alíquotas são definidas por lei ordinária — em novembro de 2026 o governo editou a MP 1.399/2026 com as alíquotas de 2027, que ainda dependia de conversão em lei pelo Congresso.",
+      "base_legal": "EC 132/2023 (CF, art. 153, VIII, e § 6º); LC 214/2025, art. 409 e seguintes",
+      "pode_mudar": true,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-031",
+      "categoria": "reforma",
+      "tema": "Cashback",
+      "nivel": "dificil",
+      "enunciado": "Pela LC 214/2025, qual é o percentual de devolução (cashback) do IBS e da CBS incidentes na conta de energia elétrica de uma família beneficiária?",
+      "alternativas": {
+        "A": "20% da CBS e 20% do IBS",
+        "B": "100% da CBS e 20% do IBS",
+        "C": "100% da CBS e 100% do IBS",
+        "D": "10% da CBS e 10% do IBS",
+        "E": "50% da CBS e 20% do IBS"
+      },
+      "resposta": "B",
+      "explicacao": "A lei prevê 100% da CBS e 20% do IBS na compra do botijão de gás de até 13 kg e nas contas de energia elétrica, água, esgoto, gás canalizado e telecomunicações; nos demais casos, 20% da CBS e 20% do IBS (a lei exclui do cashback, por exemplo, produtos sujeitos ao Imposto Seletivo). União, Estados e Municípios podem, por lei, aumentar os percentuais da sua parcela. Cuidado: os “50% da CBS” para energia, água e esgoto constavam do projeto original, mas não foi o que ficou na lei.",
+      "base_legal": "EC 132/2023 (CF, art. 156-A, § 13); LC 214/2025, art. 118",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-032",
+      "categoria": "reforma",
+      "tema": "Imóveis",
+      "nivel": "dificil",
+      "enunciado": "Uma pessoa física que aluga imóveis passa a ser contribuinte do IBS e da CBS nessas locações quando, no ano-calendário anterior:",
+      "alternativas": {
+        "A": "Tiver recebido qualquer valor de aluguel, ainda que de um único imóvel",
+        "B": "Tiver receita de aluguéis acima de R$ 81 mil, qualquer que seja o número de imóveis",
+        "C": "Tiver mais de 3 imóveis alugados ou receita de locações acima de R$ 240 mil (basta uma das condições)",
+        "D": "Tiver alugado mais de 1 imóvel, qualquer que seja a receita obtida no ano",
+        "E": "Tiver mais de 3 imóveis alugados e receita dessas locações acima de R$ 240 mil (as duas condições)"
+      },
+      "resposta": "E",
+      "explicacao": "A regra exige as duas condições ao mesmo tempo: mais de três imóveis distintos e receita acima de R$ 240 mil no ano anterior. Para o pequeno locador pessoa física, portanto, não há IBS e CBS. Quando há incidência, a locação tem redução de 70% das alíquotas e, na locação residencial, um redutor social de R$ 600 por mês por imóvel, abatido da base.",
+      "base_legal": "LC 214/2025, arts. 251, 260 e 261",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-033",
+      "categoria": "reforma",
+      "tema": "Base de cálculo",
+      "nivel": "dificil",
+      "enunciado": "Qual dos valores abaixo NÃO integra a base de cálculo do IBS e da CBS?",
+      "alternativas": {
+        "A": "Descontos incondicionais concedidos na nota fiscal",
+        "B": "Seguro cobrado do adquirente na operação",
+        "C": "Juros e multas cobrados como parte do valor da operação",
+        "D": "Frete cobrado do cliente quando o transporte é feito pelo próprio vendedor",
+        "E": "O Imposto Seletivo incidente sobre a operação"
+      },
+      "resposta": "A",
+      "explicacao": "A base é o valor da operação, incluindo acréscimos como o frete cobrado pelo próprio fornecedor, juros, multas, encargos, seguros e outros tributos — inclusive o Imposto Seletivo. Ficam fora: o próprio IBS e a própria CBS (cálculo por fora), o IPI, os descontos incondicionais, os reembolsos de valores pagos em nome de terceiros e, durante a transição, o ICMS, o ISS, o PIS e a Cofins.",
+      "base_legal": "LC 214/2025, art. 12, §§ 1º e 2º",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-034",
+      "categoria": "reforma",
+      "tema": "Créditos",
+      "nivel": "dificil",
+      "enunciado": "Pela regra geral da LC 214/2025, o contribuinte do regime regular pode apropriar o crédito de IBS e CBS de uma compra quando:",
+      "alternativas": {
+        "A": "A empresa for tributada pelo lucro real e a compra for um insumo essencial e relevante para a sua atividade",
+        "B": "A mercadoria der entrada no estoque e for registrada na escrituração, mesmo que o fornecedor nunca pague o tributo",
+        "C": "Passarem 48 meses da aquisição, em parcelas mensais de 1/48 do valor do tributo",
+        "D": "A mercadoria for revendida ao consumidor final e o cliente pagar a compra",
+        "E": "O débito do fornecedor for extinto (pago, recolhido via split ou pelo adquirente) e houver documento fiscal idôneo"
+      },
+      "resposta": "E",
+      "explicacao": "Esta é uma das maiores novidades da reforma: em regra, o crédito está ligado ao efetivo recolhimento do tributo na etapa anterior. Enquanto as formas de extinção como o split payment e o recolhimento pelo adquirente não estiverem implementadas, a lei dispensa esse requisito, e o crédito passa a depender do destaque correto do IBS e da CBS no documento fiscal da compra. O regime do IR (lucro real ou presumido) não interfere no direito ao crédito.",
+      "base_legal": "LC 214/2025, arts. 27, 47 e 48",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-035",
+      "categoria": "reforma",
+      "tema": "Transição",
+      "nivel": "muito_dificil",
+      "enunciado": "Os saldos credores de ICMS existentes em 31/12/2032, homologados pelo Estado, poderão ser compensados com o IBS. Como regra, para créditos que não sejam de bens do ativo imobilizado, essa compensação ocorrerá em:",
+      "alternativas": {
+        "A": "1 parcela (de uma só vez, em janeiro de 2033)",
+        "B": "12 parcelas mensais",
+        "C": "48 parcelas mensais",
+        "D": "60 parcelas mensais",
+        "E": "240 parcelas mensais, iguais e sucessivas"
+      },
+      "resposta": "E",
+      "explicacao": "Como o ICMS deixa de existir em 2033, a Constituição garantiu que os saldos credores regularmente apurados não se percam — mas o uso é lento: 240 parcelas mensais (20 anos) na compensação com o IBS. Créditos de bens do ativo imobilizado seguem o prazo que faltar da apropriação original (a regra de 1/48 por mês). A LC 227/2026 também prevê transferência a terceiros e ressarcimento pelo Comitê Gestor em certas situações.",
+      "base_legal": "EC 132/2023 (ADCT, art. 134); LC 227/2026",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "RT-036",
+      "categoria": "reforma",
+      "tema": "Obrigações acessórias",
+      "nivel": "dificil",
+      "enunciado": "Nas notas fiscais com os campos do IBS e da CBS, além do CST (Código de Situação Tributária), passou a existir um código que detalha a classificação tributária de cada item (por exemplo, regime regular ou uma hipótese de redução). Qual é a sigla desse código?",
+      "alternativas": {
+        "A": "CFOP",
+        "B": "cBenef",
+        "C": "CEST",
+        "D": "NCM",
+        "E": "cClassTrib"
+      },
+      "resposta": "E",
+      "explicacao": "O cClassTrib (Código de Classificação Tributária) detalha a hipótese de tributação do item no IBS e na CBS e trabalha junto com o CST do IBS/CBS (por exemplo, CST 000 para tributação integral e CST 200 para alíquota reduzida). O CFOP identifica a natureza da operação; o NCM classifica a mercadoria; o CEST é usado na substituição tributária do ICMS; e o cBenef identifica benefícios fiscais de ICMS em alguns Estados, como o Paraná.",
+      "base_legal": "LC 214/2025 (documento fiscal eletrônico); comunicados conjuntos RFB/CGIBS e notas técnicas da NF-e",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-037",
+      "categoria": "reforma",
+      "tema": "Regimes específicos",
+      "nivel": "dificil",
+      "enunciado": "No regime específico de combustíveis, o IBS e a CBS:",
+      "alternativas": {
+        "A": "Incidem em todas as etapas, com alíquotas percentuais diferentes definidas por cada Estado",
+        "B": "Incidem em todas as etapas, com crédito normal, como qualquer outra mercadoria",
+        "C": "Não incidem, porque os combustíveis ficam sujeitos apenas ao Imposto Seletivo e à Cide",
+        "D": "Incidem uma única vez, na venda ao consumidor final no posto, com alíquota percentual padrão de 26,5% sobre o preço",
+        "E": "Incidem uma única vez, com alíquotas uniformes no país, em reais por unidade de medida (por exemplo, por litro)"
+      },
+      "resposta": "E",
+      "explicacao": "Para os combustíveis, a Constituição prevê incidência monofásica (uma vez só na cadeia) e alíquotas “ad rem” — um valor fixo em reais por unidade de medida, como por litro —, uniformes em todo o território nacional e diferenciadas por produto. É parecido com o modelo já usado hoje no ICMS monofásico dos combustíveis.",
+      "base_legal": "EC 132/2023 (CF, art. 156-A, § 6º, I); LC 214/2025 (regime específico de combustíveis)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-038",
+      "categoria": "reforma",
+      "tema": "Transição",
+      "nivel": "dificil",
+      "enunciado": "Em 2026, uma empresa do regime regular emite todas as notas com o destaque correto de CBS (0,9%) e IBS (0,1%) e cumpre as demais obrigações acessórias. Como regra, ela:",
+      "alternativas": {
+        "A": "Paga os valores em dobro em 2027",
+        "B": "Recolhe os valores obrigatoriamente via split payment",
+        "C": "Precisa recolher os valores e não pode compensá-los com nada",
+        "D": "Recolhe os valores e só pode compensá-los com IRPJ e CSLL",
+        "E": "Fica dispensada de recolher esses valores"
+      },
+      "resposta": "E",
+      "explicacao": "A LC 214/2025 dispensa o recolhimento dos valores de teste de 2026 para quem cumpre as obrigações acessórias. Se houver recolhimento, o valor pode ser compensado com o PIS e a Cofins. Além disso, um ato conjunto da Receita Federal e do Comitê Gestor do IBS, de dezembro de 2025, adiou as multas pela falta de preenchimento dos campos de IBS e CBS até o primeiro dia do quarto mês após a publicação dos regulamentos. O foco de 2026 é adaptar sistemas e cadastros.",
+      "base_legal": "LC 214/2025, art. 348, § 1º; ato conjunto RFB/CGIBS de dezembro de 2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-039",
+      "categoria": "reforma",
+      "tema": "Princípios",
+      "nivel": "muito_dificil",
+      "enunciado": "A mudança gradual da distribuição da arrecadação do IBS entre os entes — da lógica de origem para a de destino — acontece em qual período?",
+      "alternativas": {
+        "A": "De 2027 a 2032, ao longo de seis anos",
+        "B": "De 2026 a 2033, junto com a transição dos tributos",
+        "C": "De 2033 a 2043, ao longo de dez anos",
+        "D": "De 2029 a 2078, ao longo de cerca de 50 anos",
+        "E": "Somente em 2033, de uma só vez, junto com o fim do ICMS"
+      },
+      "resposta": "D",
+      "explicacao": "São duas transições diferentes. A dos tributos (o que o contribuinte paga) vai de 2026 a 2033. A federativa (quem fica com o dinheiro) é bem mais longa: começa em 2029 e vai até 2078. Nesse período, parte do IBS é distribuída conforme a participação de cada ente na arrecadação antiga, e a parcela pelo destino cresce aos poucos — assim nenhum Estado ou Município perde receita de forma brusca.",
+      "base_legal": "EC 132/2023 (ADCT, art. 131); LC 227/2026",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-040",
+      "categoria": "reforma",
+      "tema": "Alíquotas",
+      "nivel": "dificil",
+      "enunciado": "Suponha que a alíquota padrão somada de IBS + CBS seja de 26,5%. Quais seriam as alíquotas aplicáveis, respectivamente, a um serviço com redução de 30% (por exemplo, serviço contábil) e a um serviço com redução de 60% (por exemplo, serviço de educação)?",
+      "alternativas": {
+        "A": "10,60% e 18,55%",
+        "B": "18,55% e 15,90%",
+        "C": "7,95% e 15,90%",
+        "D": "26,50% e 10,60%",
+        "E": "18,55% e 10,60%"
+      },
+      "resposta": "E",
+      "explicacao": "A redução é aplicada sobre a alíquota (em percentual dela), e não em pontos percentuais. Redução de 30%: paga-se 70% da alíquota → 26,5% × 0,70 = 18,55%. Redução de 60%: paga-se 40% → 26,5% × 0,40 = 10,60%. O erro comum é calcular só a parte reduzida (26,5% × 0,30 = 7,95% ou 26,5% × 0,60 = 15,90%). O número 26,5% é apenas ilustrativo: as alíquotas de referência definitivas dependem de fixação pelo Senado.",
+      "base_legal": "LC 214/2025, arts. 127 e 128",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-041",
+      "categoria": "reforma",
+      "tema": "Imóveis",
+      "nivel": "dificil",
+      "enunciado": "Na venda de um imóvel por contribuinte do regime regular, para que serve o “redutor de ajuste”?",
+      "alternativas": {
+        "A": "Para reduzir em 50% a alíquota do IBS e da CBS nas operações com imóveis",
+        "B": "Para devolver ao comprador o ITBI pago, por meio de crédito de IBS",
+        "C": "Para abater um valor fixo de R$ 100 mil da base na venda de qualquer imóvel",
+        "D": "Para abater da base valores ligados à aquisição do imóvel, tributando, em essência, só o valor agregado",
+        "E": "Para corrigir pela inflação o preço de venda, reduzindo o ganho de capital tributado no imposto de renda do vendedor"
+      },
+      "resposta": "D",
+      "explicacao": "O redutor de ajuste funciona como um “crédito” embutido na base: o valor de aquisição do imóvel (e outros itens previstos em lei) é abatido do preço de venda, para que se tribute o valor agregado — inclusive em imóveis comprados antes do novo sistema, que não geraram crédito de IBS/CBS. Ele não se confunde com o redutor social (valor fixo de R$ 100 mil por imóvel residencial novo e de R$ 30 mil por lote residencial) nem com a redução de 50% das alíquotas nas operações com imóveis.",
+      "base_legal": "LC 214/2025, arts. 257 a 259 e 261",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-042",
+      "categoria": "reforma",
+      "tema": "Exportação e importação",
+      "nivel": "dificil",
+      "enunciado": "Uma empresa brasileira do regime regular contrata um serviço de software de um fornecedor estabelecido no exterior. Como ficam o IBS e a CBS?",
+      "alternativas": {
+        "A": "Incide apenas o Imposto Seletivo, por se tratar de serviço digital estrangeiro",
+        "B": "Incidem na importação do serviço, e a empresa do regime regular pode tomar o crédito",
+        "C": "Não incidem, porque o fornecedor está no exterior e não tem cadastro no Brasil",
+        "D": "A operação é imune, como uma exportação, e não gera débito nem crédito",
+        "E": "Incide apenas o ISS sobre a importação do serviço, como acontece hoje"
+      },
+      "resposta": "B",
+      "explicacao": "O IBS e a CBS incidem também na importação de bens materiais ou imateriais, inclusive direitos, e de serviços — mesmo quando quem importa não é contribuinte habitual. Isso evita que o serviço estrangeiro fique mais barato que o nacional só por causa do tributo. Como a empresa está no regime regular, o tributo pago na importação vira crédito para ela.",
+      "base_legal": "EC 132/2023 (CF, art. 156-A, § 1º, II); LC 214/2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-043",
+      "categoria": "reforma",
+      "tema": "Imóveis",
+      "nivel": "muito_dificil",
+      "enunciado": "Um locador contribuinte do regime regular aluga um imóvel residencial por R$ 2.000,00 por mês. Considere, só para o exemplo, alíquota padrão somada de IBS + CBS de 26,5%, a redução de alíquota da locação e o redutor social da locação residencial (desconsidere atualização monetária e outros ajustes). Qual o valor mensal de IBS + CBS?",
+      "alternativas": {
+        "A": "R$ 111,30",
+        "B": "R$ 148,40",
+        "C": "R$ 159,00",
+        "D": "R$ 371,00",
+        "E": "R$ 530,00"
+      },
+      "resposta": "A",
+      "explicacao": "Passo 1 — base: R$ 2.000 − R$ 600 (redutor social por mês, por imóvel residencial) = R$ 1.400. Passo 2 — alíquota: a locação tem redução de 70%, então paga-se 30% da alíquota padrão: 26,5% × 0,30 = 7,95%. Passo 3 — tributo: R$ 1.400 × 7,95% = R$ 111,30. R$ 159,00 esquece o redutor social; R$ 148,40 usa a redução de 60% (que não é a da locação); R$ 371,00 e R$ 530,00 ignoram a redução de alíquota.",
+      "base_legal": "LC 214/2025, arts. 260 e 261",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "RT-044",
+      "categoria": "reforma",
+      "tema": "Imóveis",
+      "nivel": "muito_dificil",
+      "enunciado": "Uma incorporadora do regime regular vende um imóvel residencial novo por R$ 600.000,00. O redutor de ajuste vinculado a esse imóvel é de R$ 300.000,00. Considere alíquota padrão somada de 26,5% (ilustrativa), a redução de alíquota das operações com imóveis e o redutor social, desconsiderando regimes de transição e demais ajustes. Qual o IBS + CBS devido?",
+      "alternativas": {
+        "A": "R$ 13.250,00",
+        "B": "R$ 26.500,00",
+        "C": "R$ 39.750,00",
+        "D": "R$ 53.000,00",
+        "E": "R$ 79.500,00"
+      },
+      "resposta": "B",
+      "explicacao": "Passo 1 — redutor de ajuste: R$ 600.000 − R$ 300.000 = R$ 300.000. Passo 2 — redutor social do imóvel residencial novo: R$ 300.000 − R$ 100.000 = R$ 200.000 de base (o redutor social é aplicado depois do redutor de ajuste, até o limite da base). Passo 3 — alíquota com redução de 50%: 26,5% × 0,50 = 13,25%. Passo 4 — tributo: R$ 200.000 × 13,25% = R$ 26.500. Sem o redutor social, seriam R$ 39.750; sem a redução de alíquota, R$ 53.000.",
+      "base_legal": "LC 214/2025, arts. 257 a 259 e 261",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "RT-045",
+      "categoria": "reforma",
+      "tema": "Regimes específicos",
+      "nivel": "muito_dificil",
+      "enunciado": "No regime específico de serviços financeiros, a LC 214/2025 já fixou a soma das alíquotas de IBS e CBS para o período de transição. Qual é essa soma em 2027 e qual o patamar previsto para 2033?",
+      "alternativas": {
+        "A": "0,90% em 2027, chegando a 9,25% em 2033",
+        "B": "26,50% em 2027, caindo para 12,50% em 2033",
+        "C": "10,85% em 2027, chegando a 12,50% em 2033",
+        "D": "12,50% em 2027, chegando a 26,50% em 2033",
+        "E": "9,25% em 2027 e em 2033, sem alteração"
+      },
+      "resposta": "C",
+      "explicacao": "Os serviços financeiros têm base e alíquotas próprias, calibradas para manter a carga atual. A soma de IBS + CBS é de 10,85% em 2027 e 2028, 11,00% em 2029, 11,15% em 2030, 11,30% em 2031, 11,50% em 2032 e 12,50% em 2033 — mantida depois disso, salvo mudança em lei. Nos serviços financeiros sujeitos ao ISS durante a transição, há regra de redução para evitar sobreposição de carga.",
+      "base_legal": "LC 214/2025, art. 233",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-046",
+      "categoria": "reforma",
+      "tema": "Alíquotas",
+      "nivel": "muito_dificil",
+      "enunciado": "A LC 214/2025 prevê uma “trava” relacionada ao percentual de 26,5%. Se a avaliação quinquenal estimar que a soma das alíquotas de referência de IBS e CBS para 2033 ficará acima de 26,5%, o que deve ocorrer?",
+      "alternativas": {
+        "A": "Nada acontece, porque o percentual de 26,5% foi apenas uma estimativa usada na tramitação, sem nenhum efeito legal",
+        "B": "As alíquotas de referência de IBS e CBS são reduzidas automaticamente, por decreto do Presidente, até a soma chegar a 26,5%",
+        "C": "O Senado deve zerar a alíquota da CBS no ano seguinte, até a soma voltar ao limite",
+        "D": "O Executivo, ouvido o Comitê Gestor, deve propor ao Congresso lei complementar com medidas para voltar a até 26,5%",
+        "E": "O excesso arrecadado é devolvido a todos os consumidores por meio do cashback"
+      },
+      "resposta": "D",
+      "explicacao": "A primeira avaliação quinquenal usa dados de 2030. Se a estimativa para 2033 passar de 26,5%, o Executivo deve encaminhar, até o fim de março de 2031, um projeto de lei complementar para baixar o percentual — principalmente mexendo no alcance dos regimes com alíquotas reduzidas. Não é um corte automático. Em julho de 2026, o Comitê Gestor do IBS estimou a soma em 27,91% (18,70% de IBS e 9,21% de CBS), acima da trava.",
+      "base_legal": "LC 214/2025, art. 475, §§ 9º a 12",
+      "pode_mudar": true,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-047",
+      "categoria": "reforma",
+      "tema": "Cashback",
+      "nivel": "muito_dificil",
+      "enunciado": "A partir de quando o consumo das famílias passa a ser considerado para o cálculo do cashback?",
+      "alternativas": {
+        "A": "Janeiro de 2033 para os dois tributos",
+        "B": "Janeiro de 2029 para a CBS e janeiro de 2033 para o IBS",
+        "C": "Janeiro de 2027 para os dois tributos",
+        "D": "Janeiro de 2027 para a CBS e janeiro de 2029 para o IBS",
+        "E": "Janeiro de 2026 para os dois tributos"
+      },
+      "resposta": "D",
+      "explicacao": "O cashback acompanha a entrada de cada tributo “para valer”: a CBS passa a ser cobrada plenamente em 2027, por isso a devolução da CBS considera o consumo a partir de janeiro de 2027; o IBS só ganha peso com a transição que começa em 2029, por isso a devolução do IBS considera o consumo a partir de janeiro de 2029.",
+      "base_legal": "LC 214/2025, art. 123",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-048",
+      "categoria": "reforma",
+      "tema": "Comitê Gestor do IBS",
+      "nivel": "muito_dificil",
+      "enunciado": "Como é composto o Conselho Superior do Comitê Gestor do IBS?",
+      "alternativas": {
+        "A": "27 membros dos Estados e do DF e 27 dos Municípios, todos eleitos com voto ponderado pela população",
+        "B": "27 representantes da União e 27 dos Estados e do DF, com voto de desempate do Ministro da Fazenda nas votações",
+        "C": "27 membros dos Estados e do DF e 27 dos Municípios (14 eleitos com voto igual e 13 com voto ponderado pela população)",
+        "D": "1 representante por Estado e 1 por capital, todos indicados pelo Senado Federal",
+        "E": "54 representantes dos Municípios, eleitos diretamente pela população a cada quatro anos"
+      },
+      "resposta": "C",
+      "explicacao": "O Conselho Superior é a instância máxima do CG-IBS e tem paridade federativa: 27 membros dos Estados e do DF (um por unidade federada) e 27 dos Municípios. Do lado municipal, 14 são eleitos com voto de peso igual para todos os Municípios (o que favorece as cidades menores) e 13 com votos ponderados pela população (o que dá mais peso às cidades grandes). A União não integra o Conselho, porque o IBS não é federal.",
+      "base_legal": "EC 132/2023 (CF, art. 156-B); LC 214/2025, art. 481; LC 227/2026",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-049",
+      "categoria": "reforma",
+      "tema": "Transição",
+      "nivel": "muito_dificil",
+      "enunciado": "O que acontece, durante a transição, com os benefícios fiscais de ICMS concedidos pelos Estados?",
+      "alternativas": {
+        "A": "São mantidos integralmente até 2032 e, a partir de 2033, convertidos automaticamente em créditos de IBS para as empresas",
+        "B": "São mantidos integralmente até 2032, e o Comitê Gestor do IBS compensa, com recursos próprios, os Estados que os concederam",
+        "C": "São transferidos para a CBS a partir de 2027, mantendo o mesmo percentual de redução",
+        "D": "São reduzidos na mesma proporção do ICMS entre 2029 e 2032, e os benefícios onerosos são compensados por fundo da União",
+        "E": "São extintos imediatamente em 2027, junto com o PIS e a Cofins, sem nenhuma compensação"
+      },
+      "resposta": "D",
+      "explicacao": "Como as alíquotas do ICMS caem para 9/10, 8/10, 7/10 e 6/10 entre 2029 e 2032, os benefícios também encolhem na mesma proporção. Para proteger quem recebeu benefício oneroso (concedido por prazo certo e sob condições, como investir ou gerar empregos), a EC 132/2023 criou o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais do ICMS, com recursos da União, que compensa essas empresas até 2032. Em 2033, com a extinção do ICMS, esses benefícios deixam de existir.",
+      "base_legal": "EC 132/2023 (art. 12 da Emenda; ADCT, art. 128, § 1º); LC 214/2025, arts. 384 a 405",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-050",
+      "categoria": "reforma",
+      "tema": "Imposto Seletivo",
+      "nivel": "muito_dificil",
+      "enunciado": "Na extração de bens minerais (como minério de ferro ou petróleo), o Imposto Seletivo:",
+      "alternativas": {
+        "A": "Não incide quando o produto extraído for exportado, como ocorre com todos os demais bens sujeitos ao Imposto Seletivo",
+        "B": "É cobrado pelo Estado onde ocorre a extração, em substituição aos royalties",
+        "C": "Incide apenas sobre o petróleo e o gás natural importados, e não sobre a extração",
+        "D": "Tem alíquota fixa de 1% do valor de mercado do produto, definida diretamente pelo texto da Constituição",
+        "E": "É cobrado mesmo que o bem seja exportado, com alíquota máxima de 0,25% do valor de mercado (LC 214/2025)"
+      },
+      "resposta": "E",
+      "explicacao": "A extração é a exceção à regra de que o IS não incide nas exportações: a Constituição manda cobrá-lo independentemente da destinação e limita a alíquota a 1% do valor de mercado; a LC 214/2025 fixou um teto ainda menor, de 0,25%. A MP 1.399/2026 propôs alíquota zero para os bens minerais extraídos até 31/12/2027, mas dependia de conversão em lei.",
+      "base_legal": "EC 132/2023 (CF, art. 153, § 6º, VII); LC 214/2025",
+      "pode_mudar": true,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "RT-051",
+      "categoria": "reforma",
+      "tema": "Compras governamentais",
+      "nivel": "muito_dificil",
+      "enunciado": "Nas compras feitas pela administração pública direta, autarquias e fundações, como fica a arrecadação do IBS e da CBS?",
+      "alternativas": {
+        "A": "Fica com o Comitê Gestor do IBS e com a Receita Federal, para custear a sua estrutura",
+        "B": "É dividida igualmente entre União, Estados e Municípios, como ocorre nas demais operações tributadas",
+        "C": "Vai sempre para a União, que depois repassa a parte dos Estados e dos Municípios no ano seguinte",
+        "D": "Não existe, porque as compras públicas são imunes ao IBS e à CBS",
+        "E": "Fica integralmente com o ente que está comprando, com aplicação de um redutor sobre as alíquotas"
+      },
+      "resposta": "E",
+      "explicacao": "A Constituição determina que, nas compras públicas, o tributo vá todo para quem está comprando — evitando, por exemplo, que um Município pague imposto que acabaria com a União ou com o Estado. Na prática, zera-se a parte dos outros entes e eleva-se a do contratante, com um redutor sobre as alíquotas para manter a carga equilibrada. Para 2027, o TCU calculou um redutor de 44,2% para as compras governamentais na CBS.",
+      "base_legal": "EC 132/2023 (CF, art. 149-C); LC 214/2025",
+      "pode_mudar": true,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-001",
+      "categoria": "irpj_csll",
+      "tema": "Alíquotas",
+      "nivel": "facil",
+      "enunciado": "Qual é a regra geral de alíquotas do IRPJ?",
+      "alternativas": {
+        "A": "10% sobre o lucro, mais adicional de 15% sobre o que exceder R$ 240 mil por mês",
+        "B": "25% sobre todo o lucro, sem adicional, independentemente do valor apurado",
+        "C": "15% sobre o lucro, sem adicional, para qualquer empresa do lucro real ou presumido",
+        "D": "15% sobre o lucro, mais adicional de 10% sobre o que exceder R$ 20 mil por mês",
+        "E": "15% sobre o lucro, mais adicional de 10% sobre o que exceder R$ 20 mil por ano"
+      },
+      "resposta": "D",
+      "explicacao": "O IRPJ tem alíquota de 15% e um adicional de 10% sobre o que passar de R$ 20 mil por mês — ou seja, R$ 60 mil por trimestre ou R$ 240 mil por ano. É daí que vem a conhecida carga de 34% (15% + 10% de adicional + 9% de CSLL) para empresas com lucro mais alto. A CSLL é um tributo separado do IRPJ.",
+      "base_legal": "Lei 9.249/1995, art. 3º; Lei 9.430/1996, art. 4º",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-002",
+      "categoria": "irpj_csll",
+      "tema": "Alíquotas",
+      "nivel": "facil",
+      "enunciado": "Qual é a alíquota geral da CSLL para a maioria das empresas (não financeiras)?",
+      "alternativas": {
+        "A": "9%",
+        "B": "12%",
+        "C": "15%",
+        "D": "20%",
+        "E": "32%"
+      },
+      "resposta": "A",
+      "explicacao": "A alíquota geral da CSLL é 9%. Instituições financeiras e seguradoras têm alíquotas maiores (por exemplo, 15% para várias delas e 20% para bancos), e a LC 224/2025 elevou gradualmente a CSLL de algumas instituições do setor financeiro. Não confunda: 12% e 32% são percentuais de presunção da CSLL no lucro presumido, e não alíquotas.",
+      "base_legal": "Lei 7.689/1988, art. 3º; LC 224/2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-003",
+      "categoria": "irpj_csll",
+      "tema": "Lucro presumido",
+      "nivel": "facil",
+      "enunciado": "Pode optar pelo lucro presumido a pessoa jurídica cuja receita bruta total no ano-calendário anterior tenha sido de até:",
+      "alternativas": {
+        "A": "R$ 3,6 milhões",
+        "B": "R$ 4,8 milhões",
+        "C": "R$ 48 milhões",
+        "D": "R$ 78 milhões",
+        "E": "R$ 100 milhões"
+      },
+      "resposta": "D",
+      "explicacao": "O limite do lucro presumido é de R$ 78 milhões no ano anterior (ou R$ 6,5 milhões multiplicados pelo número de meses de atividade, se a empresa funcionou menos de 12 meses), desde que a empresa não esteja obrigada ao lucro real por outro motivo (como ser banco ou ter lucros no exterior). R$ 4,8 milhões é o teto do Simples Nacional, R$ 3,6 milhões é o sublimite do Simples para ICMS e ISS, e R$ 48 milhões era o limite antigo do presumido, válido até 2013.",
+      "base_legal": "Lei 9.718/1998, arts. 13 e 14",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-004",
+      "categoria": "irpj_csll",
+      "tema": "Lucro presumido",
+      "nivel": "facil",
+      "enunciado": "No lucro presumido, qual é o percentual de presunção do IRPJ, como regra geral, sobre a receita de venda de mercadorias e produtos?",
+      "alternativas": {
+        "A": "1,6%",
+        "B": "8%",
+        "C": "12%",
+        "D": "16%",
+        "E": "32%"
+      },
+      "resposta": "B",
+      "explicacao": "Regra geral do IRPJ: 8% para venda de mercadorias e produtos; 1,6% para revenda de combustíveis; 16% para alguns serviços de transporte (o de cargas é 8%); e 32% para a prestação de serviços em geral. Já 12% é o percentual da CSLL para comércio e indústria. Desde 2026, pela LC 224/2025, a parte da receita que passa de R$ 5 milhões no ano tem esses percentuais aumentados em 10% (8% vira 8,8%).",
+      "base_legal": "Lei 9.249/1995, arts. 15 e 20; LC 224/2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-005",
+      "categoria": "irpj_csll",
+      "tema": "Obrigações acessórias",
+      "nivel": "facil",
+      "enunciado": "O que é a ECF (Escrituração Contábil Fiscal)?",
+      "alternativas": {
+        "A": "Declaração mensal dos tributos retidos na fonte e das contribuições previdenciárias",
+        "B": "Escrituração dos lançamentos contábeis, transmitida em substituição ao livro Diário",
+        "C": "Escrituração anual da apuração do IRPJ e da CSLL, que inclui o e-Lalur e o e-Lacs",
+        "D": "Declaração anual dos rendimentos pagos a empregados e prestadores de serviços",
+        "E": "Escrituração mensal dos créditos e débitos de ICMS e IPI de cada estabelecimento"
+      },
+      "resposta": "C",
+      "explicacao": "A ECF é entregue uma vez por ano no Sped e traz as informações de apuração do IRPJ e da CSLL. Para empresas do lucro real, ela contém o e-Lalur e o e-Lacs, onde ficam as adições, exclusões e compensações que transformam o lucro contábil em lucro real e em base da CSLL. Ela substituiu a DIPJ a partir do ano-calendário de 2014. Não confunda com a ECD (Escrituração Contábil Digital), que substitui o livro Diário e traz a contabilidade em si.",
+      "base_legal": "IN RFB 2.004/2021 (ECF); Lei 12.973/2014",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-006",
+      "categoria": "irpj_csll",
+      "tema": "Lucro real",
+      "nivel": "facil",
+      "enunciado": "O lucro real corresponde a:",
+      "alternativas": {
+        "A": "Lucro líquido contábil do período, sem nenhum ajuste, antes do IRPJ e da CSLL",
+        "B": "Receita bruta do período multiplicada pelo percentual de presunção da atividade",
+        "C": "Lucro bruto, isto é, a receita líquida menos o custo das mercadorias ou serviços vendidos",
+        "D": "Lucro líquido do período ajustado pelas adições, exclusões e compensações da legislação",
+        "E": "Diferença entre todas as entradas e saídas de caixa do período de apuração"
+      },
+      "resposta": "D",
+      "explicacao": "O ponto de partida é o lucro contábil (o resultado da DRE, antes do IR). Depois faz-se o ajuste fiscal no Lalur: somam-se despesas que a lei não aceita (adições, como multas punitivas), subtraem-se receitas que a lei não tributa (exclusões, como dividendos recebidos) e compensam-se prejuízos fiscais anteriores, respeitando o limite de 30%. O resultado é o lucro real, base do IRPJ. Receita × presunção é a lógica do lucro presumido.",
+      "base_legal": "Decreto-Lei 1.598/1977, art. 6º; RIR/2018 (Decreto 9.580/2018), art. 258",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-007",
+      "categoria": "irpj_csll",
+      "tema": "Prejuízos fiscais",
+      "nivel": "media",
+      "enunciado": "Uma empresa do lucro real apurou, no ano, lucro real antes da compensação de R$ 1.000.000,00 e tem R$ 500.000,00 de prejuízo fiscal acumulado de anos anteriores. Qual será o lucro real após a compensação?",
+      "alternativas": {
+        "A": "R$ 300.000,00",
+        "B": "R$ 500.000,00",
+        "C": "R$ 700.000,00",
+        "D": "R$ 850.000,00",
+        "E": "R$ 1.000.000,00"
+      },
+      "resposta": "C",
+      "explicacao": "A compensação de prejuízo fiscal está limitada a 30% do lucro real do período (antes da compensação): 30% × R$ 1.000.000 = R$ 300.000. Lucro real: R$ 1.000.000 − R$ 300.000 = R$ 700.000. Os R$ 200.000 de prejuízo que sobraram continuam disponíveis para os próximos períodos, sem prazo para expirar — é a conhecida “trava de 30%”. A mesma regra vale para a base negativa da CSLL.",
+      "base_legal": "Lei 8.981/1995, art. 42; Lei 9.065/1995, arts. 15 e 16",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-008",
+      "categoria": "irpj_csll",
+      "tema": "Lalur",
+      "nivel": "media",
+      "enunciado": "No ajuste do lucro real, qual dos itens abaixo é uma EXCLUSÃO (diminui a base do IRPJ)?",
+      "alternativas": {
+        "A": "Resultado positivo de equivalência patrimonial",
+        "B": "Despesa com brindes",
+        "C": "Provisão para contingências trabalhistas ainda não paga",
+        "D": "Multa punitiva por infração fiscal",
+        "E": "Doação feita a uma pessoa física"
+      },
+      "resposta": "A",
+      "explicacao": "Exclusão é o que entrou no lucro contábil, mas a lei não tributa (ou permite deduzir). O ganho de equivalência patrimonial é excluído porque o lucro da investida já é tributado nela. Já multas punitivas, brindes, provisões não dedutíveis e doações sem amparo legal são adições: a contabilidade registrou como despesa, mas a lei não aceita a dedução (no caso das provisões, a dedução ocorre quando a despesa se efetivar).",
+      "base_legal": "Decreto-Lei 1.598/1977, art. 23; Lei 9.249/1995, art. 13; RIR/2018",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-009",
+      "categoria": "irpj_csll",
+      "tema": "Lucro presumido",
+      "nivel": "media",
+      "enunciado": "Uma prestadora de serviços em geral, optante pelo lucro presumido, teve receita de R$ 500.000,00 no trimestre (abaixo do limite trimestral a partir do qual se aplica o acréscimo da LC 224/2025). Qual o IRPJ total do trimestre?",
+      "alternativas": {
+        "A": "R$ 16.000,00",
+        "B": "R$ 24.000,00",
+        "C": "R$ 34.000,00",
+        "D": "R$ 40.000,00",
+        "E": "R$ 50.000,00"
+      },
+      "resposta": "C",
+      "explicacao": "Base presumida: R$ 500.000 × 32% = R$ 160.000. IRPJ normal: 15% × R$ 160.000 = R$ 24.000. Adicional: 10% sobre o que excede R$ 60.000 no trimestre (R$ 20 mil × 3 meses): 10% × (R$ 160.000 − R$ 60.000) = R$ 10.000. Total: R$ 34.000. Lembrete: desde 2026, o acréscimo de 10% nos percentuais da LC 224/2025 só atinge a receita que passar de R$ 5 milhões por ano (R$ 1,25 milhão por trimestre, com ajustes).",
+      "base_legal": "Lei 9.249/1995, arts. 3º e 15; Lei 9.430/1996, art. 25; LC 224/2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-010",
+      "categoria": "irpj_csll",
+      "tema": "JCP",
+      "nivel": "media",
+      "enunciado": "A partir de 2026, qual é a alíquota do Imposto de Renda Retido na Fonte sobre os juros sobre capital próprio (JCP) pagos ou creditados?",
+      "alternativas": {
+        "A": "10%",
+        "B": "15%",
+        "C": "17,5%",
+        "D": "20%",
+        "E": "27,5%"
+      },
+      "resposta": "C",
+      "explicacao": "A LC 224/2025 elevou o IRRF sobre JCP de 15% para 17,5%, com efeitos a partir de 1º de janeiro de 2026. Para a empresa do lucro real, o JCP continua dedutível do IRPJ e da CSLL, dentro dos limites legais. Para quem recebe, o IRRF é, em regra, definitivo (pessoa física) ou antecipação do imposto devido (pessoa jurídica).",
+      "base_legal": "Lei 9.249/1995, art. 9º; LC 224/2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-011",
+      "categoria": "irpj_csll",
+      "tema": "Indébito tributário",
+      "nivel": "media",
+      "enunciado": "Qual é o prazo, como regra geral, para o contribuinte pedir a restituição de um tributo pago indevidamente (por exemplo, IRPJ recolhido a maior)?",
+      "alternativas": {
+        "A": "2 anos, contados da data do pagamento indevido",
+        "B": "5 anos, contados da data em que a Receita homologar a declaração",
+        "C": "3 anos, contados da entrega da declaração retificadora",
+        "D": "10 anos, pela tese dos “cinco mais cinco” (homologação tácita mais prescrição)",
+        "E": "5 anos, contados da data do pagamento indevido (extinção do crédito tributário)"
+      },
+      "resposta": "E",
+      "explicacao": "O CTN dá 5 anos para pedir a restituição, contados da extinção do crédito tributário. Nos tributos lançados por homologação (como IRPJ, CSLL, PIS e Cofins), a LC 118/2005 esclareceu que a extinção ocorre no pagamento antecipado, e o STF decidiu que esse prazo de 5 anos vale para as ações ajuizadas a partir de 9/6/2005. A antiga tese dos “cinco mais cinco” (10 anos) ficou superada. Na prática: indébitos com mais de 5 anos do pagamento estão prescritos.",
+      "base_legal": "CTN, arts. 165 e 168, I; LC 118/2005, art. 3º; STF, RE 566.621 (Tema 4)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-012",
+      "categoria": "irpj_csll",
+      "tema": "Compensação",
+      "nivel": "media",
+      "enunciado": "Depois da transmissão de uma Declaração de Compensação (PER/DCOMP), em quanto tempo ela é considerada homologada tacitamente, se a Receita Federal não se manifestar?",
+      "alternativas": {
+        "A": "1 ano",
+        "B": "2 anos",
+        "C": "3 anos",
+        "D": "5 anos",
+        "E": "10 anos"
+      },
+      "resposta": "D",
+      "explicacao": "Pela Lei 9.430/1996, a Receita tem 5 anos, contados da data da entrega da declaração de compensação, para analisá-la. Passado esse prazo sem manifestação, a compensação é considerada homologada tacitamente e o débito compensado fica definitivamente extinto. Por isso, no trabalho com indébitos, é importante controlar as datas de transmissão.",
+      "base_legal": "Lei 9.430/1996, art. 74, § 5º",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-013",
+      "categoria": "irpj_csll",
+      "tema": "Obrigações acessórias",
+      "nivel": "media",
+      "enunciado": "Para fatos geradores a partir de janeiro de 2025, onde passaram a ser declarados os débitos de IRPJ e CSLL que antes iam para a DCTF (PGD)?",
+      "alternativas": {
+        "A": "Continuam na DCTF PGD mensal, sem nenhuma mudança",
+        "B": "No eSocial, no evento mensal de fechamento da folha de pagamento",
+        "C": "Na DCTFWeb, por meio do MIT (Módulo de Inclusão de Tributos)",
+        "D": "Na EFD-Contribuições, junto com o PIS e a Cofins",
+        "E": "Apenas na ECF, de forma consolidada, uma vez por ano"
+      },
+      "resposta": "C",
+      "explicacao": "A IN RFB nº 2.237/2024 extinguiu a DCTF convencional para fatos geradores a partir de janeiro de 2025. Os débitos que eram informados no PGD DCTF (como IRPJ, CSLL, PIS, Cofins, IPI e IOF) passaram a ser lançados no MIT, que alimenta a DCTFWeb. Declarações originais ou retificadoras de períodos até dezembro de 2024 continuam seguindo as regras e os programas antigos.",
+      "base_legal": "IN RFB nº 2.237/2024",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-014",
+      "categoria": "irpj_csll",
+      "tema": "Lucro presumido",
+      "nivel": "media",
+      "enunciado": "No lucro presumido, como são tratadas as receitas financeiras (por exemplo, rendimentos de aplicações financeiras) na base de cálculo do IRPJ?",
+      "alternativas": {
+        "A": "Recebem o percentual de presunção de 32%, como as receitas de prestação de serviços",
+        "B": "Recebem o percentual de presunção de 8%, como as receitas de venda de mercadorias",
+        "C": "São excluídas da base, porque já sofreram retenção definitiva de IR na fonte",
+        "D": "São somadas integralmente (100%) à base de cálculo, sem aplicar percentual de presunção",
+        "E": "Só entram na base na parte que superar R$ 20 mil por mês de rendimentos"
+      },
+      "resposta": "D",
+      "explicacao": "O percentual de presunção vale só para a receita bruta da atividade. Ganhos de capital, rendimentos de aplicações e demais receitas são acrescidos por inteiro à base presumida. O IR retido na fonte sobre as aplicações não é perdido: ele é deduzido do IRPJ devido, como antecipação.",
+      "base_legal": "Lei 9.430/1996, art. 25, II",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-015",
+      "categoria": "irpj_csll",
+      "tema": "Incentivos fiscais",
+      "nivel": "dificil",
+      "enunciado": "Sobre a chamada tese do “PAT em dobro”, assinale a alternativa correta:",
+      "alternativas": {
+        "A": "Tem previsão expressa na lei para valer também na CSLL, e o tema já é pacífico nos tribunais superiores",
+        "B": "Foi declarada inconstitucional pelo STF, que proibiu qualquer incentivo fiscal ligado ao PAT",
+        "C": "Permite que empresas do lucro presumido deduzam em dobro, da receita bruta, as despesas com alimentação",
+        "D": "Permite deduzir do IRPJ devido o triplo das despesas com o PAT, sem o limite de 4%",
+        "E": "Usa a Lei 6.321/1976 para excluir do lucro tributável o dobro das despesas com o PAT, tese que o STJ tem acolhido"
+      },
+      "resposta": "E",
+      "explicacao": "A Receita Federal aplica o incentivo como dedução do imposto devido: multiplica as despesas com o PAT pela alíquota de 15% e limita o resultado a 4% do IRPJ (sem o adicional). Os contribuintes defendem o texto da Lei 6.321/1976: excluir do lucro tributável (no Lalur) o dobro dessas despesas — o que costuma gerar economia maior, inclusive com reflexo no adicional. O STJ tem decidido que a dedução em dobro deve recair sobre o lucro tributável e que decretos não podem restringi-la; seguem em debate, por exemplo, o alcance do limite de 4% e a extensão à CSLL (a maioria das decisões restringe a tese ao IRPJ). O incentivo só vale para o lucro real.",
+      "base_legal": "Lei 6.321/1976, art. 1º; Lei 9.532/1997, arts. 5º e 6º; RIR/2018, art. 641; STJ, Informativo 775",
+      "pode_mudar": true,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-016",
+      "categoria": "irpj_csll",
+      "tema": "Alíquotas",
+      "nivel": "dificil",
+      "enunciado": "Uma empresa iniciou as atividades em 1º de setembro e optou pelo lucro real anual. No encerramento do ano (31/12), apurou lucro real de R$ 200.000,00. Qual o IRPJ total devido (alíquota + adicional)?",
+      "alternativas": {
+        "A": "R$ 30.000,00",
+        "B": "R$ 42.000,00",
+        "C": "R$ 44.000,00",
+        "D": "R$ 46.000,00",
+        "E": "R$ 50.000,00"
+      },
+      "resposta": "B",
+      "explicacao": "O limite do adicional é R$ 20.000 multiplicados pelo número de meses do período de apuração. De setembro a dezembro são 4 meses: R$ 80.000. IRPJ: 15% × R$ 200.000 = R$ 30.000. Adicional: 10% × (R$ 200.000 − R$ 80.000) = R$ 12.000. Total: R$ 42.000. Quem usa o limite anual cheio (R$ 240.000) erra e chega a R$ 30.000; quem usa o limite trimestral (R$ 60.000) chega a R$ 44.000.",
+      "base_legal": "Lei 9.249/1995, art. 3º, § 1º; Lei 9.430/1996, art. 4º",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-017",
+      "categoria": "irpj_csll",
+      "tema": "Jurisprudência",
+      "nivel": "dificil",
+      "enunciado": "Uma empresa recebeu a restituição de um tributo pago indevidamente, corrigida pela taxa Selic. Segundo o STF (Tema 962), sobre os valores de Selic recebidos nessa repetição de indébito:",
+      "alternativas": {
+        "A": "Incide IRRF definitivo de 15%",
+        "B": "Incidem IRPJ e CSLL normalmente, como receita financeira",
+        "C": "Incide apenas a CSLL",
+        "D": "Incidem IRPJ e CSLL somente quando o indébito é restituído em dinheiro",
+        "E": "Não incidem IRPJ e CSLL"
+      },
+      "resposta": "E",
+      "explicacao": "O STF entendeu que a Selic recebida na repetição de indébito tributário serve para recompor o que o contribuinte perdeu (danos emergentes), e não representa acréscimo patrimonial; por isso é inconstitucional cobrar IRPJ e CSLL sobre ela. Atenção: a tese trata dos juros Selic. O valor principal do tributo recuperado, se havia sido deduzido como despesa no passado, em regra é tributável quando recuperado.",
+      "base_legal": "STF, RE 1.063.187 (Tema 962 da repercussão geral)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-018",
+      "categoria": "irpj_csll",
+      "tema": "Jurisprudência",
+      "nivel": "dificil",
+      "enunciado": "No julgamento da “tese do século” (exclusão do ICMS da base do PIS e da Cofins — Tema 69), o STF modulou os efeitos da decisão. Assinale a afirmativa correta:",
+      "alternativas": {
+        "A": "Efeitos desde 13/05/2021, e somente para as empresas do lucro presumido",
+        "B": "Não houve modulação, e todos podem recuperar os últimos dez anos de PIS e Cofins",
+        "C": "Efeitos desde 15/03/2017 (ressalvadas as ações já ajuizadas), com exclusão do ICMS destacado na nota",
+        "D": "Efeitos desde 15/03/2017 para todos os contribuintes, com exclusão apenas do ICMS efetivamente recolhido",
+        "E": "Efeitos desde 13/05/2021, com exclusão apenas do ICMS efetivamente recolhido aos Estados"
+      },
+      "resposta": "C",
+      "explicacao": "O mérito foi julgado em 15/03/2017 (RE 574.706). Nos embargos, julgados em 13/05/2021, o STF definiu que a exclusão vale a partir de 15/03/2017, exceto para quem já tinha ação judicial ou processo administrativo protocolado até essa data, e que o ICMS a ser excluído é o destacado na nota fiscal — e não o efetivamente pago. Com a extinção do PIS e da Cofins em 2027, a discussão fica restrita ao passado (e a CBS já nasce calculada por fora, sem ICMS na base).",
+      "base_legal": "STF, RE 574.706 (Tema 69); embargos de declaração julgados em 13/05/2021",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-019",
+      "categoria": "irpj_csll",
+      "tema": "Lucro presumido",
+      "nivel": "dificil",
+      "enunciado": "Uma prestadora de serviços em geral do lucro presumido teve receita bruta de R$ 7.000.000,00 em 2026, distribuída igualmente nos quatro trimestres (R$ 1.750.000,00 por trimestre). Considerando o acréscimo de 10% nos percentuais de presunção da LC 224/2025 sobre a receita que exceder R$ 5 milhões no ano (R$ 1,25 milhão por trimestre), qual é a soma das bases de cálculo do IRPJ dos quatro trimestres?",
+      "alternativas": {
+        "A": "R$ 2.240.000,00",
+        "B": "R$ 2.304.000,00",
+        "C": "R$ 2.440.000,00",
+        "D": "R$ 2.464.000,00",
+        "E": "R$ 2.940.000,00"
+      },
+      "resposta": "B",
+      "explicacao": "O acréscimo é de 10% sobre o percentual (32% × 1,10 = 35,2%), e não de 10 pontos percentuais. Por trimestre: R$ 1.250.000 × 32% = R$ 400.000, mais R$ 500.000 × 35,2% = R$ 176.000, totalizando R$ 576.000. No ano: 4 × R$ 576.000 = R$ 2.304.000. Sem o acréscimo, seriam R$ 2.240.000; somar 10 pontos (42%) sobre o excedente daria R$ 2.440.000; e aplicar 35,2% sobre toda a receita, R$ 2.464.000. Na CSLL, o acréscimo passou a valer a partir de abril de 2026, por causa da noventena. Há ações judiciais questionando a regra.",
+      "base_legal": "LC 224/2025, art. 4º, § 4º, VII, e § 5º; Decreto 12.808/2025; IN RFB 2.305/2025",
+      "pode_mudar": true,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-020",
+      "categoria": "irpj_csll",
+      "tema": "Dividendos",
+      "nivel": "dificil",
+      "enunciado": "Em março de 2026, uma sociedade paga R$ 60.000,00 de lucros (apurados em 2026) a um único sócio pessoa física residente no Brasil, e esse é o único pagamento do mês a ele. Qual o IRRF devido, pela Lei 15.270/2025?",
+      "alternativas": {
+        "A": "R$ 0,00",
+        "B": "R$ 1.000,00",
+        "C": "R$ 6.000,00",
+        "D": "R$ 9.000,00",
+        "E": "R$ 16.500,00"
+      },
+      "resposta": "C",
+      "explicacao": "Desde janeiro de 2026, quando uma mesma pessoa jurídica paga a uma mesma pessoa física residente mais de R$ 50.000 de lucros ou dividendos no mesmo mês, há retenção de 10% sobre o total pago — e não só sobre o excesso: 10% × R$ 60.000 = R$ 6.000. Esse valor é uma antecipação, que entra no cálculo da tributação mínima anual de quem tem rendimentos acima de R$ 600 mil por ano. Há regra de transição para lucros apurados até 2025, que deve ser analisada caso a caso.",
+      "base_legal": "Lei 15.270/2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-021",
+      "categoria": "irpj_csll",
+      "tema": "Subvenções",
+      "nivel": "dificil",
+      "enunciado": "Desde 2024, como funciona o tratamento federal das subvenções para investimento (por exemplo, um benefício de ICMS concedido para implantar ou expandir um empreendimento) para a empresa do lucro real?",
+      "alternativas": {
+        "A": "Continua excluindo 100% da subvenção das bases do IRPJ e da CSLL, como na Lei 12.973/2014",
+        "B": "Apura crédito fiscal de 34% (IRPJ + CSLL) sobre as receitas de subvenção, sem precisar de habilitação prévia",
+        "C": "Após habilitação na Receita, apura crédito fiscal de 25% (alíquota do IRPJ) sobre as receitas de subvenção",
+        "D": "Deixa de reconhecer a subvenção como receita, sem qualquer efeito no IRPJ e na CSLL",
+        "E": "Apura crédito fiscal de 9% (alíquota da CSLL) sobre a subvenção, compensável com a CSLL"
+      },
+      "resposta": "C",
+      "explicacao": "A Lei 14.789/2023 revogou o art. 30 da Lei 12.973/2014, que permitia excluir as subvenções da base do IRPJ e da CSLL. Agora a receita de subvenção é tributada, e a empresa habilitada pode apurar um crédito fiscal de 25% sobre ela (só a alíquota do IRPJ, sem a CSLL), que pode ser compensado ou ressarcido. Ou seja: o benefício ficou menor do que no regime antigo e depende de requisitos formais.",
+      "base_legal": "Lei 14.789/2023, arts. 1º a 6º; IN RFB 2.170/2023",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-022",
+      "categoria": "irpj_csll",
+      "tema": "Jurisprudência",
+      "nivel": "muito_dificil",
+      "enunciado": "Pelo entendimento do STJ no Tema 1.182 (fatos anteriores à Lei 14.789/2023), como ficavam os benefícios fiscais de ICMS na apuração do IRPJ e da CSLL?",
+      "alternativas": {
+        "A": "O crédito presumido só podia ser excluído com prova de investimento em ativo imobilizado",
+        "B": "O crédito presumido podia ser excluído sem requisitos; os demais benefícios, só cumprindo os requisitos legais",
+        "C": "Nenhum benefício de ICMS podia ser excluído da base do IRPJ e da CSLL, nem o crédito presumido",
+        "D": "Todos os benefícios de ICMS podiam ser excluídos livremente, sem nenhum requisito legal",
+        "E": "Só a isenção podia ser excluída, sem requisitos; o crédito presumido era sempre tributado pelo IRPJ e pela CSLL"
+      },
+      "resposta": "B",
+      "explicacao": "No EREsp 1.517.492 (2017), o STJ decidiu que tributar o crédito presumido de ICMS violaria o pacto federativo (a União estaria tributando um incentivo dado pelo Estado). No Tema 1.182 (2023), o STJ diferenciou: essa lógica vale só para o crédito presumido; para os demais benefícios (isenção, redução de base de cálculo, diferimento etc.), a exclusão depende dos requisitos legais, como registrar os valores em reserva de lucros e não distribuí-los. Para fatos a partir de 2024, a Lei 14.789/2023 mudou a sistemática, e o tratamento do crédito presumido no novo regime é discutido nos tribunais.",
+      "base_legal": "STJ, REsp 1.945.110 e REsp 1.987.158 (Tema 1.182); EREsp 1.517.492; LC 160/2017, art. 10; Lei 12.973/2014, art. 30",
+      "pode_mudar": true,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-023",
+      "categoria": "irpj_csll",
+      "tema": "JCP",
+      "nivel": "muito_dificil",
+      "enunciado": "Uma empresa do lucro real quer pagar o máximo de JCP dedutível no ano. Dados: patrimônio líquido considerado na base de cálculo = R$ 10.000.000; TJLP do ano = 7%; lucro líquido do período (depois da CSLL e antes do IRPJ e dos próprios JCP) = R$ 1.000.000; lucros acumulados + reservas de lucros = R$ 800.000. Qual é o valor máximo de JCP dedutível?",
+      "alternativas": {
+        "A": "R$ 350.000",
+        "B": "R$ 400.000",
+        "C": "R$ 500.000",
+        "D": "R$ 700.000",
+        "E": "R$ 1.000.000"
+      },
+      "resposta": "C",
+      "explicacao": "Passo 1 — juros calculados: TJLP × PL = 7% × R$ 10.000.000 = R$ 700.000. Passo 2 — limite: o JCP dedutível não pode passar do maior entre 50% do lucro do período (R$ 500.000) e 50% dos lucros acumulados e reservas de lucros (R$ 400.000), ou seja, R$ 500.000. Passo 3 — vale o menor entre o calculado e o limite: R$ 500.000. Desde 2026, o IRRF sobre o JCP é de 17,5%.",
+      "base_legal": "Lei 9.249/1995, art. 9º; LC 224/2025",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-024",
+      "categoria": "irpj_csll",
+      "tema": "IRPF mínimo",
+      "nivel": "muito_dificil",
+      "enunciado": "Pela Lei 15.270/2025, uma pessoa física residente teve, em 2026, rendimentos totais de R$ 900.000,00 para fins da tributação mínima anual. Qual é a alíquota da tributação mínima aplicável?",
+      "alternativas": {
+        "A": "0%",
+        "B": "2,5%",
+        "C": "5%",
+        "D": "7,5%",
+        "E": "10%"
+      },
+      "resposta": "C",
+      "explicacao": "A tributação mínima começa acima de R$ 600 mil por ano, e a alíquota cresce em linha reta de 0% até 10%, que é atingida em R$ 1,2 milhão. Um jeito de calcular: (rendimentos ÷ 60.000) − 10. Para R$ 900.000: 15 − 10 = 5%. Do valor mínimo calculado são descontados o IR já pago (inclusive as retenções de 10% sobre dividendos), e há um redutor para que a soma da tributação da empresa e da pessoa física não ultrapasse certos limites.",
+      "base_legal": "Lei 15.270/2025 (Lei 9.250/1995, art. 16-A)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "IR-025",
+      "categoria": "irpj_csll",
+      "tema": "Estimativas mensais",
+      "nivel": "muito_dificil",
+      "enunciado": "No lucro real anual, a empresa recolhe estimativas mensais. Em que situação ela pode suspender ou reduzir o pagamento da estimativa de um mês?",
+      "alternativas": {
+        "A": "Quando balancetes mostrarem que o imposto do lucro real acumulado no ano já está coberto pelo que foi pago",
+        "B": "Apenas com autorização prévia da Receita Federal, pedida por processo digital no e-CAC antes do vencimento",
+        "C": "Sempre que o resultado do mês isolado for prejuízo, mesmo que a empresa não levante balancete",
+        "D": "Quando a receita bruta do mês for inferior a R$ 20 mil, limite do adicional",
+        "E": "Somente no mês de dezembro, quando é feito o ajuste anual do lucro real"
+      },
+      "resposta": "A",
+      "explicacao": "A estimativa mensal é calculada sobre a receita, com percentuais parecidos com os do presumido. Mas a empresa pode usar balancetes de suspensão ou redução: se o imposto calculado sobre o lucro real acumulado desde janeiro já estiver coberto pelo que foi pago, ela suspende ou reduz a estimativa do mês. Os balancetes precisam seguir a lei comercial e fiscal e ser registrados (no e-Lalur/ECF). É uma ferramenta importante de planejamento de caixa.",
+      "base_legal": "Lei 8.981/1995, art. 35; Lei 9.430/1996, art. 2º",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-026",
+      "categoria": "irpj_csll",
+      "tema": "Prejuízos fiscais",
+      "nivel": "muito_dificil",
+      "enunciado": "A trava de 30% para compensação de prejuízos fiscais tem uma exceção conhecida. Qual?",
+      "alternativas": {
+        "A": "Prejuízos da atividade rural, compensados com o lucro real da própria atividade rural",
+        "B": "Prejuízos de empresas incorporadas, que podem ser usados integralmente pela incorporadora",
+        "C": "Prejuízos não operacionais, como a perda na venda de imobilizado",
+        "D": "Prejuízos de controladas no exterior",
+        "E": "Prejuízos de empresas que saíram do Simples Nacional"
+      },
+      "resposta": "A",
+      "explicacao": "O prejuízo fiscal da atividade rural pode ser compensado com o lucro real da atividade rural de períodos seguintes sem o limite de 30%. Já os prejuízos não operacionais têm uma restrição extra (só compensam com lucros da mesma natureza, observada a trava), e o prejuízo fiscal da empresa incorporada não passa para a incorporadora.",
+      "base_legal": "Regras da atividade rural (Lei 8.023/1990; RIR/2018); Lei 9.249/1995, art. 31; Decreto-Lei 2.341/1987, art. 33",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "IR-027",
+      "categoria": "irpj_csll",
+      "tema": "Doações",
+      "nivel": "muito_dificil",
+      "enunciado": "Na apuração do lucro real, as doações a entidades civis sem fins lucrativos que prestem serviços gratuitos em benefício de empregados ou da comunidade (atendidos os requisitos legais) são dedutíveis até qual limite?",
+      "alternativas": {
+        "A": "1,5% do lucro operacional",
+        "B": "2% do lucro operacional",
+        "C": "4% do IRPJ devido",
+        "D": "6% do IRPJ devido",
+        "E": "30% do lucro real"
+      },
+      "resposta": "B",
+      "explicacao": "A regra geral é que doações são indedutíveis (adição no Lalur). Há exceções: doações a instituições de ensino e pesquisa (até 1,5% do lucro operacional) e a entidades civis sem fins lucrativos que prestem serviços gratuitos a empregados ou à comunidade (até 2% do lucro operacional, antes de computada a própria doação), cumpridos os requisitos. Os 4% lembram o limite do incentivo do PAT, e 30% é a trava da compensação de prejuízos.",
+      "base_legal": "Lei 9.249/1995, art. 13, § 2º, II e III",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "CG-001",
+      "categoria": "contabilidade",
+      "tema": "Patrimônio",
+      "nivel": "facil",
+      "enunciado": "Uma empresa tem Ativo total de R$ 500.000 e Passivo (obrigações com terceiros) de R$ 300.000. Qual é o valor do Patrimônio Líquido?",
+      "alternativas": {
+        "A": "−R$ 200.000",
+        "B": "R$ 200.000",
+        "C": "R$ 300.000",
+        "D": "R$ 500.000",
+        "E": "R$ 800.000"
+      },
+      "resposta": "B",
+      "explicacao": "A equação fundamental da contabilidade é: Ativo = Passivo + Patrimônio Líquido. Logo, PL = Ativo − Passivo = R$ 500.000 − R$ 300.000 = R$ 200.000. Em palavras simples: tudo o que a empresa tem (ativo), menos o que ela deve a terceiros (passivo), é o que sobra para os sócios (PL).",
+      "base_legal": "Lei 6.404/1976, arts. 178 a 182; CPC 00 (R2)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "CG-002",
+      "categoria": "contabilidade",
+      "tema": "Regime de competência",
+      "nivel": "facil",
+      "enunciado": "Uma empresa prestou um serviço em dezembro de 2026 e só vai receber em fevereiro de 2027. Pelo regime de competência, em que mês a receita deve ser reconhecida?",
+      "alternativas": {
+        "A": "Dezembro de 2026, quando o serviço foi prestado",
+        "B": "Janeiro de 2027, quando a fatura vencer",
+        "C": "Metade em dezembro e metade em fevereiro",
+        "D": "Fevereiro de 2027, quando o dinheiro entrar",
+        "E": "Somente quando o cliente quitar a última parcela"
+      },
+      "resposta": "A",
+      "explicacao": "No regime de competência, receitas e despesas são registradas quando acontecem (quando o serviço é prestado ou o bem é entregue), e não quando o dinheiro entra ou sai. O valor a receber fica registrado como um direito (clientes a receber) no ativo. O regime de caixa — que considera só o recebimento — não é aceito pela contabilidade societária, embora a legislação tributária permita usá-lo em algumas situações, como no lucro presumido.",
+      "base_legal": "CPC 00 (R2); Lei 6.404/1976, art. 177; CPC 47",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-003",
+      "categoria": "contabilidade",
+      "tema": "Contas",
+      "nivel": "facil",
+      "enunciado": "Qual das contas abaixo tem saldo de natureza credora?",
+      "alternativas": {
+        "A": "Estoque de mercadorias",
+        "B": "Despesas com salários",
+        "C": "Fornecedores",
+        "D": "Clientes (duplicatas a receber)",
+        "E": "Caixa"
+      },
+      "resposta": "C",
+      "explicacao": "Contas de passivo (como Fornecedores), de patrimônio líquido e de receita aumentam a crédito e têm saldo credor. Contas de ativo (Caixa, Estoques, Clientes) e de despesa aumentam a débito e têm saldo devedor. Um jeito simples de lembrar: o que a empresa tem ou gasta é devedor; o que ela deve ou ganha é credor.",
+      "base_legal": "Método das partidas dobradas; CPC 00 (R2)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-004",
+      "categoria": "contabilidade",
+      "tema": "Lançamentos",
+      "nivel": "facil",
+      "enunciado": "Uma empresa comprou mercadorias para revenda, a prazo, sem tributos recuperáveis. Qual é o lançamento contábil correto?",
+      "alternativas": {
+        "A": "Débito: Caixa / Crédito: Estoque de mercadorias",
+        "B": "Débito: Fornecedores / Crédito: Estoque de mercadorias",
+        "C": "Débito: Custo das mercadorias vendidas / Crédito: Caixa",
+        "D": "Débito: Estoque de mercadorias / Crédito: Caixa",
+        "E": "Débito: Estoque de mercadorias / Crédito: Fornecedores"
+      },
+      "resposta": "E",
+      "explicacao": "A empresa ganhou um bem (o estoque aumenta; ativo aumenta a débito) e assumiu uma dívida com o fornecedor (o passivo aumenta a crédito). Como a compra foi a prazo, o caixa não se altera agora; ele só será movimentado no pagamento (débito em Fornecedores e crédito em Caixa). O CMV só aparece quando a mercadoria é vendida.",
+      "base_legal": "Método das partidas dobradas; CPC 16 (R1)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-005",
+      "categoria": "contabilidade",
+      "tema": "Depreciação",
+      "nivel": "facil",
+      "enunciado": "Uma máquina custou R$ 120.000, tem vida útil estimada de 10 anos e valor residual de R$ 20.000. Pelo método linear, qual é a depreciação anual?",
+      "alternativas": {
+        "A": "R$ 8.000",
+        "B": "R$ 10.000",
+        "C": "R$ 12.000",
+        "D": "R$ 14.000",
+        "E": "R$ 20.000"
+      },
+      "resposta": "B",
+      "explicacao": "Deprecia-se só o valor que a empresa espera “consumir”: custo menos valor residual = R$ 120.000 − R$ 20.000 = R$ 100.000. Dividindo pela vida útil: R$ 100.000 ÷ 10 = R$ 10.000 por ano. O erro comum é dividir o custo inteiro (R$ 12.000), esquecendo o valor residual.",
+      "base_legal": "CPC 27 – Ativo Imobilizado",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "CG-006",
+      "categoria": "contabilidade",
+      "tema": "DRE",
+      "nivel": "facil",
+      "enunciado": "Dados de uma empresa no ano: receita bruta de vendas R$ 1.000.000; devoluções de vendas R$ 50.000; tributos sobre vendas R$ 150.000; custo das mercadorias vendidas R$ 400.000. Qual é a receita líquida?",
+      "alternativas": {
+        "A": "R$ 400.000",
+        "B": "R$ 600.000",
+        "C": "R$ 800.000",
+        "D": "R$ 850.000",
+        "E": "R$ 1.000.000"
+      },
+      "resposta": "C",
+      "explicacao": "Receita líquida = receita bruta − deduções (devoluções, abatimentos e tributos sobre vendas) = R$ 1.000.000 − R$ 50.000 − R$ 150.000 = R$ 800.000. O CMV não entra aqui: ele é subtraído da receita líquida para chegar ao lucro bruto (R$ 800.000 − R$ 400.000 = R$ 400.000).",
+      "base_legal": "Lei 6.404/1976, art. 187; CPC 26 (R1)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "CG-007",
+      "categoria": "contabilidade",
+      "tema": "Balanço patrimonial",
+      "nivel": "facil",
+      "enunciado": "Uma empresa emprestou dinheiro a um terceiro para receber de volta daqui a 3 anos. No balanço de hoje, esse direito é classificado como:",
+      "alternativas": {
+        "A": "Ativo não circulante (realizável a longo prazo)",
+        "B": "Investimentos, junto com as participações societárias",
+        "C": "Passivo não circulante (exigível a longo prazo)",
+        "D": "Patrimônio líquido, como reserva de capital",
+        "E": "Ativo circulante, por ser um direito da empresa"
+      },
+      "resposta": "A",
+      "explicacao": "O critério é o prazo: o que será recebido ou pago em até 12 meses após a data do balanço (ou dentro do ciclo operacional) é circulante; o que passa disso é não circulante. Como o recebimento ocorrerá em 3 anos e é um direito da empresa, ele fica no ativo não circulante, no grupo realizável a longo prazo.",
+      "base_legal": "Lei 6.404/1976, art. 179; CPC 26 (R1)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-008",
+      "categoria": "contabilidade",
+      "tema": "Estoques",
+      "nivel": "media",
+      "enunciado": "Estoque inicial: 10 unidades a R$ 10,00. Compra: 20 unidades a R$ 13,00. Venda: 15 unidades. Pelo método PEPS, qual é o custo das mercadorias vendidas (CMV)?",
+      "alternativas": {
+        "A": "R$ 150,00",
+        "B": "R$ 165,00",
+        "C": "R$ 180,00",
+        "D": "R$ 195,00",
+        "E": "R$ 200,00"
+      },
+      "resposta": "B",
+      "explicacao": "No PEPS (primeiro que entra, primeiro que sai), saem primeiro as unidades mais antigas: 10 unidades × R$ 10 = R$ 100, mais 5 unidades × R$ 13 = R$ 65. CMV = R$ 165. Pelo custo médio seria R$ 180 (custo total de R$ 360 ÷ 30 unidades = R$ 12 por unidade × 15). O UEPS daria R$ 195, mas não é aceito pelas normas contábeis (CPC 16) nem pela legislação do IR.",
+      "base_legal": "CPC 16 (R1) – Estoques",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "CG-009",
+      "categoria": "contabilidade",
+      "tema": "Estoques",
+      "nivel": "media",
+      "enunciado": "Um lote de estoque custou R$ 50.000. Hoje, o preço estimado de venda é R$ 48.000 e as despesas necessárias para vendê-lo são estimadas em R$ 3.000. Por qual valor o estoque deve aparecer no balanço?",
+      "alternativas": {
+        "A": "R$ 45.000",
+        "B": "R$ 47.000",
+        "C": "R$ 48.000",
+        "D": "R$ 50.000",
+        "E": "R$ 53.000"
+      },
+      "resposta": "A",
+      "explicacao": "O estoque é medido pelo menor valor entre o custo e o valor realizável líquido (VRL). VRL = preço estimado de venda − despesas para vender = R$ 48.000 − R$ 3.000 = R$ 45.000. Como o VRL é menor que o custo (R$ 50.000), o estoque vai a R$ 45.000 e a empresa reconhece uma perda de R$ 5.000 no resultado. Para o IRPJ e a CSLL, essa perda estimada é, em regra, indedutível até a efetiva realização.",
+      "base_legal": "CPC 16 (R1), itens 9 e 28 a 33",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "CG-010",
+      "categoria": "contabilidade",
+      "tema": "Provisões",
+      "nivel": "media",
+      "enunciado": "Uma empresa é ré em uma ação trabalhista. Os advogados avaliam a perda como PROVÁVEL, e o valor pode ser estimado com confiabilidade em R$ 80.000. Pelo CPC 25, o que a empresa deve fazer?",
+      "alternativas": {
+        "A": "Reconhecer um ativo contingente de R$ 80.000",
+        "B": "Não registrar nem divulgar nada",
+        "C": "Registrar a despesa apenas quando pagar a condenação",
+        "D": "Reconhecer uma provisão de R$ 80.000 no passivo",
+        "E": "Apenas divulgar o processo em nota explicativa, sem registrar nada"
+      },
+      "resposta": "D",
+      "explicacao": "Regra prática do CPC 25: perda provável e valor estimável → reconhece provisão (passivo e despesa); perda possível → só divulga em nota explicativa; perda remota → não precisa nem divulgar. Atenção ao lado fiscal: essa provisão é indedutível para o IRPJ e a CSLL enquanto não for paga (adição no Lalur), o que costuma gerar IR e CSLL diferidos ativos.",
+      "base_legal": "CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes; Lei 9.249/1995, art. 13, I",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-011",
+      "categoria": "contabilidade",
+      "tema": "DFC",
+      "nivel": "media",
+      "enunciado": "Na Demonstração dos Fluxos de Caixa (DFC), em qual atividade deve ser classificado o pagamento à vista na compra de uma máquina para a fábrica?",
+      "alternativas": {
+        "A": "Atividades de investimento",
+        "B": "Não entra na DFC, porque é só uma troca de ativos",
+        "C": "Atividades operacionais",
+        "D": "Variação cambial do caixa",
+        "E": "Atividades de financiamento"
+      },
+      "resposta": "A",
+      "explicacao": "A DFC separa o caixa em três grupos: operacional (o dia a dia: receber de clientes, pagar fornecedores e salários), investimento (comprar e vender ativos de longo prazo, como máquinas e participações) e financiamento (relação com credores e sócios: empréstimos, amortizações, aportes e, em geral, dividendos pagos). A compra de máquina é investimento.",
+      "base_legal": "CPC 03 (R2) – Demonstração dos Fluxos de Caixa",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-012",
+      "categoria": "contabilidade",
+      "tema": "Tributos recuperáveis",
+      "nivel": "media",
+      "enunciado": "Uma empresa comprou mercadorias para revenda por R$ 10.000, com ICMS destacado de R$ 1.800 que ela pode recuperar (compensar) depois. Qual é o valor a registrar no estoque?",
+      "alternativas": {
+        "A": "R$ 1.800",
+        "B": "R$ 8.200",
+        "C": "R$ 9.100",
+        "D": "R$ 10.000",
+        "E": "R$ 11.800"
+      },
+      "resposta": "B",
+      "explicacao": "Tributos recuperáveis não fazem parte do custo do estoque, porque a empresa vai descontá-los depois: R$ 10.000 − R$ 1.800 = R$ 8.200 no estoque, e R$ 1.800 em uma conta de ICMS a recuperar (ativo). Com a reforma, a lógica continua: o IBS e a CBS que geram crédito também ficam fora do custo — a diferença é que, por serem calculados por fora, eles aparecem somados ao preço na nota.",
+      "base_legal": "CPC 16 (R1), item 11",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "CG-013",
+      "categoria": "contabilidade",
+      "tema": "Fatos contábeis",
+      "nivel": "media",
+      "enunciado": "O pagamento, em dinheiro, de uma despesa de aluguel do mês é classificado como fato contábil:",
+      "alternativas": {
+        "A": "Misto aumentativo, porque envolve caixa e resultado ao mesmo tempo",
+        "B": "Modificativo aumentativo, porque gera uma saída de caixa",
+        "C": "Permutativo, porque só troca um ativo por outro de igual valor",
+        "D": "Permutativo diminutivo, porque reduz o ativo e o passivo",
+        "E": "Modificativo diminutivo, porque reduz o patrimônio líquido"
+      },
+      "resposta": "E",
+      "explicacao": "Fato permutativo só troca elementos sem mudar o PL (ex.: comprar mercadoria à vista). Fato modificativo altera o PL: aumentativo quando há receita, diminutivo quando há despesa. Fato misto combina as duas coisas (ex.: receber um título com juros). Pagar aluguel reduz o caixa e gera despesa, diminuindo o PL: é modificativo diminutivo.",
+      "base_legal": "Teoria contábil (fatos permutativos, modificativos e mistos)",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-014",
+      "categoria": "contabilidade",
+      "tema": "Impairment",
+      "nivel": "dificil",
+      "enunciado": "Um equipamento está registrado por R$ 500.000 (já líquido da depreciação). Seu valor justo líquido de despesas de venda é R$ 420.000, e seu valor em uso é R$ 450.000. Pelo CPC 01, qual é a perda por redução ao valor recuperável (impairment)?",
+      "alternativas": {
+        "A": "R$ 0",
+        "B": "R$ 30.000",
+        "C": "R$ 50.000",
+        "D": "R$ 80.000",
+        "E": "R$ 500.000"
+      },
+      "resposta": "C",
+      "explicacao": "O valor recuperável é o MAIOR entre o valor justo líquido de despesas de venda (R$ 420.000) e o valor em uso (R$ 450.000): R$ 450.000. Como o ativo está registrado por R$ 500.000, acima do recuperável, reconhece-se perda de R$ 50.000. Faz sentido: a empresa escolheria a melhor alternativa (usar ou vender), então o ativo vale, para ela, a maior das duas. Para o IRPJ e a CSLL, essa perda só é dedutível quando o bem for alienado ou baixado.",
+      "base_legal": "CPC 01 (R1) – Redução ao Valor Recuperável de Ativos; Lei 12.973/2014, art. 32",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "CG-015",
+      "categoria": "contabilidade",
+      "tema": "Arrendamento",
+      "nivel": "dificil",
+      "enunciado": "Uma empresa aluga um galpão por 5 anos, em contrato não cancelável. Pelo CPC 06 (R2), como o arrendatário (locatário) contabiliza esse contrato?",
+      "alternativas": {
+        "A": "Registra apenas a despesa de aluguel todo mês, sem nada no balanço, por ser locação",
+        "B": "Registra o galpão como imobilizado próprio, sem reconhecer nenhum passivo",
+        "C": "Reconhece um passivo pelo valor total dos aluguéis, sem desconto, e nenhum ativo",
+        "D": "Reconhece um ativo de direito de uso e um passivo de arrendamento, a valor presente",
+        "E": "Apenas divulga o contrato em nota explicativa, com o valor total dos aluguéis"
+      },
+      "resposta": "D",
+      "explicacao": "Desde o CPC 06 (R2), quase todo arrendamento vai para o balanço do arrendatário: um ativo (o direito de usar o galpão) e um passivo (a obrigação de pagar os aluguéis, a valor presente). No resultado aparecem a depreciação do direito de uso e os juros do passivo, em vez de uma despesa de aluguel. As exceções opcionais são os contratos de curto prazo (até 12 meses) e os de ativos de baixo valor.",
+      "base_legal": "CPC 06 (R2) – Arrendamentos",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-016",
+      "categoria": "contabilidade",
+      "tema": "Receita",
+      "nivel": "dificil",
+      "enunciado": "O CPC 47 organiza o reconhecimento de receita em cinco etapas. Qual das opções abaixo NÃO é uma dessas etapas?",
+      "alternativas": {
+        "A": "Identificar as obrigações de desempenho prometidas ao cliente no contrato",
+        "B": "Identificar o contrato com o cliente e verificar se ele tem substância comercial",
+        "C": "Determinar o preço da transação, considerando inclusive valores variáveis",
+        "D": "Reconhecer a receita somente quando o dinheiro for recebido do cliente",
+        "E": "Alocar o preço da transação a cada obrigação de desempenho"
+      },
+      "resposta": "D",
+      "explicacao": "As cinco etapas são: (1) identificar o contrato; (2) identificar as obrigações de desempenho (o que foi prometido entregar); (3) determinar o preço da transação; (4) alocar o preço a cada obrigação; e (5) reconhecer a receita quando (ou à medida que) cada obrigação é cumprida — ou seja, quando o controle do bem ou serviço passa ao cliente. O recebimento do dinheiro não é o critério.",
+      "base_legal": "CPC 47 – Receita de Contrato com Cliente",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-017",
+      "categoria": "contabilidade",
+      "tema": "Investimentos",
+      "nivel": "dificil",
+      "enunciado": "Uma investidora tem 30% de uma coligada (com influência significativa). No ano, a coligada teve lucro de R$ 200.000 e distribuiu R$ 50.000 de dividendos. Como a investidora reconhece esses fatos pelo método da equivalência patrimonial?",
+      "alternativas": {
+        "A": "Receita de equivalência de R$ 60.000; os dividendos de R$ 15.000 reduzem o investimento",
+        "B": "Receita de equivalência de R$ 45.000, já líquida dos dividendos recebidos da coligada",
+        "C": "Receita de equivalência de R$ 200.000, pelo lucro total da coligada",
+        "D": "Apenas receita de dividendos de R$ 15.000, quando forem recebidos",
+        "E": "Receita de equivalência de R$ 60.000 e mais R$ 15.000 de receita de dividendos"
+      },
+      "resposta": "A",
+      "explicacao": "Na equivalência, a investidora reconhece a sua parte no lucro da coligada: 30% × R$ 200.000 = R$ 60.000 (o investimento aumenta e há receita). Quando a coligada distribui dividendos, a investidora recebe 30% × R$ 50.000 = R$ 15.000, mas isso não é nova receita — o lucro já foi reconhecido —, então o valor sai do investimento e vai para o caixa (ou para dividendos a receber). No Lalur, o resultado positivo da equivalência é excluído do lucro real.",
+      "base_legal": "CPC 18 (R2) – Investimento em Coligada e Controlada; Decreto-Lei 1.598/1977, art. 23",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-018",
+      "categoria": "contabilidade",
+      "tema": "Tributos sobre o lucro",
+      "nivel": "dificil",
+      "enunciado": "Uma empresa do lucro real registrou provisão para contingências de R$ 100.000, que só será dedutível quando for paga. Considerando IRPJ + CSLL de 34% e expectativa de lucros tributáveis futuros, o que deve ser reconhecido pelo CPC 32?",
+      "alternativas": {
+        "A": "Nenhum efeito, porque a provisão é indedutível",
+        "B": "Ativo fiscal diferido de R$ 34.000",
+        "C": "Ativo fiscal diferido de R$ 25.000",
+        "D": "Despesa adicional de IR de R$ 34.000, sem registro de diferido",
+        "E": "Passivo fiscal diferido de R$ 34.000"
+      },
+      "resposta": "B",
+      "explicacao": "Hoje a provisão é indedutível (adição no Lalur), então a empresa paga mais IRPJ e CSLL agora; quando a perda for paga, ela poderá deduzir (exclusão no futuro). Essa diferença temporária dedutível gera um ativo fiscal diferido: R$ 100.000 × 34% = R$ 34.000, desde que seja provável haver lucro tributável futuro para aproveitá-lo. Usar 25% esqueceria a CSLL (9%).",
+      "base_legal": "CPC 32 – Tributos sobre o Lucro",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-019",
+      "categoria": "contabilidade",
+      "tema": "Ajuste a valor presente",
+      "nivel": "dificil",
+      "enunciado": "Uma empresa vendeu um equipamento para receber em 3 anos, com juros embutidos no preço. Pelo CPC 12 (ajuste a valor presente), os juros embutidos devem ser:",
+      "alternativas": {
+        "A": "Registrados como despesa financeira do vendedor, por se tratar de prazo concedido",
+        "B": "Reconhecidos integralmente como receita de venda na data da entrega do equipamento",
+        "C": "Reconhecidos como receita financeira integralmente na data da venda",
+        "D": "Separados da receita de venda e reconhecidos como receita financeira ao longo do prazo",
+        "E": "Ignorados, porque não estão destacados de forma explícita no contrato de venda"
+      },
+      "resposta": "D",
+      "explicacao": "Quando há financiamento embutido (venda a longo prazo), a receita de venda é registrada pelo valor presente — o equivalente ao preço “à vista” — e a diferença é receita financeira, reconhecida conforme o tempo passa. Assim as demonstrações separam o que é ganho com a venda do que é ganho com o financiamento concedido ao cliente.",
+      "base_legal": "CPC 12 – Ajuste a Valor Presente; CPC 47",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-020",
+      "categoria": "contabilidade",
+      "tema": "Depreciação",
+      "nivel": "muito_dificil",
+      "enunciado": "Uma máquina foi comprada em 01/01/X1 por R$ 200.000, com vida útil de 10 anos e sem valor residual (método linear). Em 01/01/X4, a empresa revisou as estimativas: vida útil remanescente de 4 anos e valor residual de R$ 20.000. Qual é a depreciação de X4?",
+      "alternativas": {
+        "A": "R$ 20.000",
+        "B": "R$ 25.000",
+        "C": "R$ 30.000",
+        "D": "R$ 35.000",
+        "E": "R$ 45.000"
+      },
+      "resposta": "C",
+      "explicacao": "Até 31/12/X3 foram 3 anos de depreciação de R$ 20.000: valor contábil de R$ 200.000 − R$ 60.000 = R$ 140.000. A mudança de estimativa é aplicada daqui para a frente (prospectivamente), sem refazer os anos anteriores: (R$ 140.000 − R$ 20.000) ÷ 4 anos = R$ 30.000 por ano. R$ 35.000 esqueceria o novo valor residual; R$ 45.000 partiria do custo original.",
+      "base_legal": "CPC 27; CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "CG-021",
+      "categoria": "contabilidade",
+      "tema": "Imobilizado",
+      "nivel": "muito_dificil",
+      "enunciado": "Uma empresa instala uma estrutura por R$ 1.000.000 e assume a obrigação de desmontá-la ao fim do uso. O valor presente estimado da desmontagem é R$ 100.000. Pelo CPC 27, como fica o registro inicial?",
+      "alternativas": {
+        "A": "Imobilizado de R$ 1.000.000; a desmontagem vira despesa só quando acontecer",
+        "B": "Imobilizado de R$ 900.000",
+        "C": "Imobilizado de R$ 1.000.000 e apenas nota explicativa sobre a desmontagem",
+        "D": "Imobilizado de R$ 1.100.000, com contrapartida de R$ 100.000 em receita",
+        "E": "Imobilizado de R$ 1.100.000, com uma provisão de R$ 100.000 no passivo"
+      },
+      "resposta": "E",
+      "explicacao": "O custo do imobilizado inclui a estimativa inicial dos custos de desmontagem, remoção e restauração do local, quando a empresa tem essa obrigação. Por isso o ativo é registrado por R$ 1.100.000 e, em contrapartida, reconhece-se uma provisão (passivo) de R$ 100.000, que vai sendo atualizada pelos juros ao longo do tempo. O custo total é depreciado durante a vida útil.",
+      "base_legal": "CPC 27, item 16, “c”; CPC 25",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-022",
+      "categoria": "contabilidade",
+      "tema": "DFC",
+      "nivel": "muito_dificil",
+      "enunciado": "Dados do ano: lucro líquido R$ 100.000; depreciação R$ 20.000; aumento da conta Clientes R$ 30.000; aumento da conta Fornecedores R$ 10.000; ganho na venda de imobilizado R$ 5.000. Pelo método indireto, qual é o caixa líquido gerado pelas atividades operacionais?",
+      "alternativas": {
+        "A": "R$ 75.000",
+        "B": "R$ 95.000",
+        "C": "R$ 105.000",
+        "D": "R$ 120.000",
+        "E": "R$ 155.000"
+      },
+      "resposta": "B",
+      "explicacao": "Parte-se do lucro e ajusta-se o que não é caixa operacional: + depreciação R$ 20.000 (despesa que não saiu do caixa); − ganho na venda do imobilizado R$ 5.000 (o dinheiro da venda entra em investimento); − aumento de Clientes R$ 30.000 (vendeu e ainda não recebeu); + aumento de Fornecedores R$ 10.000 (comprou e ainda não pagou). Resultado: 100 + 20 − 5 − 30 + 10 = R$ 95.000.",
+      "base_legal": "CPC 03 (R2), itens 18 a 20",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "CG-023",
+      "categoria": "contabilidade",
+      "tema": "JCP",
+      "nivel": "muito_dificil",
+      "enunciado": "Pelas normas contábeis aplicáveis no Brasil (ICPC 08), como devem ser contabilizados os juros sobre capital próprio (JCP) declarados aos sócios?",
+      "alternativas": {
+        "A": "Como distribuição de resultado, diretamente no patrimônio líquido, como os dividendos",
+        "B": "Como custo dos produtos vendidos, rateado entre os estoques do período",
+        "C": "Como despesa financeira no resultado, sem qualquer ajuste na apresentação",
+        "D": "Como despesa operacional, porque é dedutível na apuração do IRPJ e da CSLL",
+        "E": "Como redução do capital social, por remunerar o capital investido pelos sócios"
+      },
+      "resposta": "A",
+      "explicacao": "Para fins tributários, o JCP é tratado como despesa dedutível (dentro dos limites da Lei 9.249/1995). Mas, na contabilidade societária, ele é uma forma de remunerar o sócio com o lucro, como o dividendo: por isso é registrado diretamente em conta de patrimônio líquido (lucros acumulados ou reservas). O benefício fiscal (a economia de IRPJ e CSLL) aparece no resultado, na linha dos tributos sobre o lucro.",
+      "base_legal": "ICPC 08 (R1); Lei 9.249/1995, art. 9º",
+      "pode_mudar": false,
+      "embaralhar_alternativas": true
+    },
+    {
+      "id": "CG-024",
+      "categoria": "contabilidade",
+      "tema": "Combinação de negócios",
+      "nivel": "muito_dificil",
+      "enunciado": "Uma empresa comprou 100% de outra por R$ 10 milhões. Na data da compra, o patrimônio líquido contábil da adquirida era R$ 5 milhões, e o valor justo dos seus ativos líquidos identificáveis era R$ 7 milhões. Qual é o ágio por expectativa de rentabilidade futura (goodwill)?",
+      "alternativas": {
+        "A": "R$ 0",
+        "B": "R$ 2 milhões",
+        "C": "R$ 3 milhões",
+        "D": "R$ 5 milhões",
+        "E": "R$ 7 milhões"
+      },
+      "resposta": "C",
+      "explicacao": "Pelo CPC 15, o goodwill é o que se pagou além do valor justo dos ativos líquidos identificáveis: R$ 10 milhões − R$ 7 milhões = R$ 3 milhões. A diferença entre o valor justo (R$ 7 milhões) e o PL contábil (R$ 5 milhões) — R$ 2 milhões — é a mais-valia de ativos e passivos, registrada separadamente. O goodwill não é amortizado na contabilidade, mas passa por teste anual de impairment; para fins fiscais, há regras próprias de dedução (Lei 12.973/2014).",
+      "base_legal": "CPC 15 (R1) – Combinação de Negócios; Lei 12.973/2014, arts. 20 e 22",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    },
+    {
+      "id": "CG-025",
+      "categoria": "contabilidade",
+      "tema": "Tributos recuperáveis",
+      "nivel": "muito_dificil",
+      "enunciado": "Uma empresa optante pelo Simples Nacional (que não apropria créditos de IBS e CBS) compra mercadorias para revenda de um fornecedor do regime regular por R$ 100.000, com R$ 26.500 de IBS + CBS destacados na nota (valores ilustrativos). Qual é o custo a registrar no estoque?",
+      "alternativas": {
+        "A": "R$ 73.500",
+        "B": "R$ 100.000",
+        "C": "R$ 113.250",
+        "D": "R$ 126.500",
+        "E": "R$ 153.000"
+      },
+      "resposta": "D",
+      "explicacao": "Pelo CPC 16, entram no custo do estoque os tributos que a empresa NÃO consegue recuperar. Como o optante pelo Simples Nacional (sem a opção pelo regime regular do IBS/CBS) não pode apropriar créditos desses tributos, os R$ 26.500 viram custo: R$ 100.000 + R$ 26.500 = R$ 126.500. Se a compradora fosse do regime regular, registraria R$ 100.000 no estoque e R$ 26.500 como tributo a recuperar.",
+      "base_legal": "CPC 16 (R1), item 11; LC 214/2025, art. 47",
+      "pode_mudar": false,
+      "embaralhar_alternativas": false
+    }
+  ]
+}

@@ -20,3 +20,10 @@ O mapa usa o OpenStreetMap. Pagamentos, logins e dados são simulados: nada é c
 
 - **E** (`/e/`): o mapa da cidade à noite, com cada rolê aceso como uma luz.
 - **F** (`/f/`): a versão E com o visual revisto pela skill [unslop](https://heydamir.design/unslop), de Damir Sokolovsky (CC BY 4.0). Tons escuros neutros, uma luz âmbar só no que está aberto agora, e a cor guardada para os cartazes no mapa e os ingressos de papel.
+
+## App de questões (Reforma Tributária, IRPJ/CSLL e Contabilidade)
+
+Outro projeto deste repositório: um app de estudo com questões de múltipla escolha, feito para o celular e que funciona offline.
+
+- Código-fonte e instruções: [`app-questoes/`](app-questoes/README.md)
+- Versão publicada: pasta `questoes/` (no GitHub Pages, em `/questoes/`)
