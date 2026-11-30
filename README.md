@@ -20,3 +20,9 @@ O mapa usa o OpenStreetMap. Pagamentos, logins e dados são simulados: nada é c
 
 - **E** (`/e/`): o mapa da cidade à noite, com cada rolê aceso como uma luz.
 - **F** (`/f/`): a versão E com o visual revisto pela skill [unslop](https://heydamir.design/unslop), de Damir Sokolovsky (CC BY 4.0). Tons escuros neutros, uma luz âmbar só no que está aberto agora, e a cor guardada para os cartazes no mapa e os ingressos de papel.
+
+## Desafio ABCD (`/quiz/`)
+
+Jogo de perguntas de múltipla escolha (A, B, C e D) em quatro níveis: fácil, médio, difícil e muito difícil. Tem vidas, cronômetro, ajudas (50:50, pular e mais tempo), estrelas por nível e o modo Escalada, que passa pelos quatro níveis em ordem.
+
+As questões e as regras (tempo, pontos, vidas, quantas perguntas por partida) ficam em `quiz/questoes.js`. Para trocar as questões, só esse arquivo muda.
