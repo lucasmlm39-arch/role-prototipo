@@ -21,8 +21,11 @@ O mapa usa o OpenStreetMap. Pagamentos, logins e dados são simulados: nada é c
 - **E** (`/e/`): o mapa da cidade à noite, com cada rolê aceso como uma luz.
 - **F** (`/f/`): a versão E com o visual revisto pela skill [unslop](https://heydamir.design/unslop), de Damir Sokolovsky (CC BY 4.0). Tons escuros neutros, uma luz âmbar só no que está aberto agora, e a cor guardada para os cartazes no mapa e os ingressos de papel.
 
-## Desafio ABCD (`/quiz/`)
+## Desafio Fiscal e Contábil (`/quiz/`)
 
-Jogo de perguntas de múltipla escolha (A, B, C e D) em quatro níveis: fácil, médio, difícil e muito difícil. Tem vidas, cronômetro, ajudas (50:50, pular e mais tempo), estrelas por nível e o modo Escalada, que passa pelos quatro níveis em ordem.
+Jogo de perguntas de múltipla escolha sobre Reforma Tributária, IRPJ e CSLL e Contabilidade Geral, em quatro níveis: fácil, média, difícil e muito difícil. Tem escolha de tema, vidas, cronômetro, ajudas (50:50, pular e mais tempo), estrelas por nível, o modo Escalada e, depois de cada resposta, a explicação e a base legal.
 
-As questões e as regras (tempo, pontos, vidas, quantas perguntas por partida) ficam em `quiz/questoes.js`. Para trocar as questões, só esse arquivo muda.
+- `quiz/questoes.json`: as questões, no formato original (categorias, níveis, alternativas de A a E, resposta, explicação, base legal, `pode_mudar` e `embaralhar_alternativas`). Para atualizar as questões, basta trocar este arquivo.
+- `quiz/config.js`: as regras do jogo (nome, tempo e pontos de cada nível, vidas, perguntas por partida).
+
+O jogo lê o `questoes.json` pela rede, então precisa ser aberto pelo GitHub Pages ou por um servidor local; aberto direto do computador, ele avisa isso na tela.

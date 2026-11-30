@@ -1,7 +1,7 @@
 {
-  "name": "Desafio ABCD",
-  "short_name": "Desafio ABCD",
-  "description": "Jogo de perguntas de múltipla escolha em quatro níveis",
+  "name": "Desafio Fiscal e Contábil",
+  "short_name": "Desafio",
+  "description": "Jogo de perguntas sobre Reforma Tributária, IRPJ e CSLL e Contabilidade Geral",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
